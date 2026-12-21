@@ -1,0 +1,4 @@
+INFO: checkls_ver is '1'; used the latest matching checklist, v1.0.2.
+For projectMetadata: Success!
+For sampleMetadata: Success!
+INFO: wrote fairefier_metadata.xlsx, fairefier_warn_error.xlsx, fairefier_issues.tsv and fairefier_summary.json

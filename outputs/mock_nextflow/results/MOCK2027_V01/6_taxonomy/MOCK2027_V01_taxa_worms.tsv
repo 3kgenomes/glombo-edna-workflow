@@ -1,0 +1,11 @@
+taxonID	scientificName	taxonRank	AphiaID	scientificNameID	worms_name	status	valid_AphiaID	valid_name	isMarine	match_method	flag
+1		no rank								none	unidentified_sequence
+237413	Catostylus mosaicus	species	99900001	urn:lsid:marinespecies.org:taxname:99900001	Catostylus mosaicus	accepted			1	lookup_table	
+521031	Hyperlophus vittatus	species	99900002	urn:lsid:marinespecies.org:taxname:99900002	Hyperlophus vittatus	accepted			1	lookup_table	
+1545895	Chaetodontiformes	order	99900003	urn:lsid:marinespecies.org:taxname:99900003	Chaetodontiformes	accepted			1	lookup_table	
+349311	Engraulis australis	species	99900004	urn:lsid:marinespecies.org:taxname:99900004	Engraulis australis	accepted			1	lookup_table	
+1041512	Pseudo-nitzschia hasleana	species	99900005	urn:lsid:marinespecies.org:taxname:99900005	Pseudo-nitzschia hasleana	accepted			1	lookup_table	
+41953	Pseudo-nitzschia	genus	99900006	urn:lsid:marinespecies.org:taxname:99900006	Pseudo-nitzschia	accepted			1	lookup_table	
+1104381	Vicicitus globosus	species	99900007	urn:lsid:marinespecies.org:taxname:99900007	Vicicitus globosus	accepted			1	lookup_table	
+371681	Skeletonema grevillei	species								none	no_worms_match
+267982	Skeletonema tropicum	species								none	no_worms_match

@@ -1,0 +1,4 @@
+voyage_id,samp_name,sample_type,filter_no,wilderlab_uid,eventDate,decimalLatitude,decimalLongitude,samp_size,samp_size_unit,qc_flags,date_sent,wilderlab_job_id
+MOCK2027_V01,MOCK2027-001,sample,1,900001,2027-01-10T02:00:34Z/2027-01-10T02:30:34Z,-43.28202,147.677463,4337.0,mL,,,
+MOCK2027_V01,MOCK2027-002,sample,2,900002,2027-01-10T04:00:34Z/2027-01-10T04:30:34Z,-43.49802,147.881463,4374.0,mL,,,
+MOCK2027_V01,MOCK2027-C01,field negative control,,900003,2027-01-10T05:00:00Z/2027-01-10T05:00:00Z,,,1000.0,mL,,,

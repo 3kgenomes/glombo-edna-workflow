@@ -1,0 +1,7 @@
+Plan check for MOCK2027_V01
+assays: WV, CI; planned samples: 2
+RESULT: ready (0 errors, 3 warnings)
+
+WARN   project: 'study_factor' not given (recommended)
+WARN   project: 'sterilise_method' not given (recommended)
+WARN   sample_defaults: 'samp_collect_device' not given (recommended)

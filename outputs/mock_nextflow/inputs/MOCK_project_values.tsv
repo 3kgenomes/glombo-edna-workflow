@@ -1,0 +1,60 @@
+term	value	assay
+project_name	MOCK eDNA voyage for workflow testing (not real data)	
+project_contact	mock.contact@example.org	
+recordedBy	Mock Person	
+institution	MOCK	
+neg_cont_0_1	0	
+pos_cont_0_1	0	
+license	CC BY 4.0	
+checksum_method	MD5	
+otu_final_description	MOCK table: ASVs copied from a Wilderlab example report, counts scaled down	
+pcr_0_1	1	
+pcr_cycles	38	
+pcr_rep	2	
+pcr_dna_vol	1.5	
+pcr_primer_vol_forward	0.5	
+pcr_primer_vol_reverse	0.5	
+pcr_primer_conc_forward	10	
+pcr_primer_conc_reverse	10	
+commercial_mm	MyTaq 2x Red Mix, with BSA at 2 mg/mL	
+platform	ILLUMINA	
+barcoding_pcr_appr	one-step PCR	
+sequencing_location	Wilderlab	
+lib_layout	single end	
+lib_screen	Libraries, with the negative controls, pooled, cleaned and double size-selected with AMPure XP beads (0.9x and 1.2x); concentration measured with Qubit 4	
+seq_method_additional	Fusion-tag primers with Illumina P5/P7 adapters, the TruSeq sequencing-primer site on the forward primer and unique 8 or 9 bp indexes differing by at least 3 bp; pooled library at 650 pM with 15% PhiX; 200 cycles in one direction	
+instrument	Illumina NextSeq 1000 [OBI_0003606]	
+seq_kit	NextSeq 1000/2000 P1 XLEAP-SBS Reagent cartridge	
+otu_db	Wilderlab's reference database of trimmed GenBank and BOLD sequences; RDP v18 for UM	
+demux_tool	insect v1.4.0 (R package)	
+otu_clust_tool	DADA2	
+min_reads_cutoff	5	
+min_reads_cutoff_unit	reads	
+screen_contam_method	Wilderlab removes sequences assigned to humans before reporting	
+tax_assign_cat	sequence similarity	
+otu_seq_comp_appr	Exact match (100% identity and coverage) with lowest common ancestor; unmatched sequences longer than 50 bp queried with SINTAX (threshold 0.99)	
+tax_class_id_cutoff	100	
+tax_class_query_cutoff	100	
+tax_class_collapse	Lowest common ancestor: matches to several species assigned to genus, and to several genera to family	
+tax_class_other	Assignment for BU, BE, BX and UM, and by SINTAX, restricted to genus or higher	
+targetTaxonomicAssay	Vertebrates	WV
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72_0.25;38	WV
+annealingTemp	58	WV
+target_gene	16S rRNA (LSU mitochondria)	WV
+pcr_primer_forward	GACGAGAAGACCCTWTGGAGC	WV
+pcr_primer_reverse	CCRYGGTCGCCCCAAC	WV
+pcr_primer_name_forward	16S_FishSyn_Short forward	WV
+pcr_primer_name_reverse	16S_FishSyn_Short reverse	WV
+pcr_primer_reference_forward	https://doi.org/10.1002/edn3.93	WV
+pcr_primer_reference_reverse	https://doi.org/10.1002/edn3.93	WV
+targetTaxonomicAssay	Invertebrates	CI
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:45_0.167;elongation:72_0.25;38	CI
+annealingTemp	45	CI
+target_gene	COI	CI
+pcr_primer_forward	DACWGGWTGAACWGTWTAYCCHCC	CI
+pcr_primer_reverse	GTTGTAATAAAATTAAYDGCYCCTARAATDGA	CI
+pcr_primer_name_forward	mlCOIintF (modified)	CI
+pcr_primer_name_reverse	CIR	CI
+pcr_primer_reference_forward	https://doi.org/10.1186/1742-9994-10-34	CI
+pcr_primer_reference_reverse	https://peerj.com/articles/16963/	CI
+samp_vol_we_dna_ext_unit	mL	

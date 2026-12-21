@@ -1,0 +1,6 @@
+OBIS readiness check: dwc
+events 3, occurrences 39, dna rows 39, emof rows 42
+RESULT: NOT READY (2 errors, 0 warnings)
+
+ERROR  occurrence.csv: 4 rows without scientificNameID (no WoRMS match): Skeletonema grevillei (2); Skeletonema tropicum (2)
+ERROR  occurrence.csv: 15 rows carry MOCK AphiaIDs (999...). Test data: do not publish

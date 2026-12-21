@@ -1,0 +1,32 @@
+# curie_map:
+#   FAIRe: https://github.com/FAIR-eDNA/FAIRe_checklist#
+#   local: 'urn:faire-mapper:local:'
+#   skos: http://www.w3.org/2004/02/skos/core#
+#   semapv: https://w3id.org/semapv/vocab/
+#   dwc: http://rs.tdwg.org/dwc/terms/
+# mapping_set_id: urn:edna-workflow:stage2-sample-table
+# comment: fixed crosswalk; the Stage 2 table already uses FAIRe term names
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	confidence	comment	combine_order	value_part
+local:samp_name	samp_name	skos:exactMatch	FAIRe:samp_name	samp_name	semapv:ManualMappingCuration	1.0	fixed		
+local:eventDate	eventDate	skos:exactMatch	FAIRe:eventDate	eventDate	semapv:ManualMappingCuration	1.0	fixed		
+local:decimalLatitude	decimalLatitude	skos:exactMatch	FAIRe:decimalLatitude	decimalLatitude	semapv:ManualMappingCuration	1.0	fixed		
+local:decimalLongitude	decimalLongitude	skos:exactMatch	FAIRe:decimalLongitude	decimalLongitude	semapv:ManualMappingCuration	1.0	fixed		
+local:coordinateUncertaintyInMeters	coordinateUncertaintyInMeters	skos:exactMatch	dwc:coordinateUncertaintyInMeters	coordinateUncertaintyInMeters	semapv:ManualMappingCuration	1.0	fixed		
+local:samp_size	samp_size	skos:exactMatch	FAIRe:samp_size	samp_size	semapv:ManualMappingCuration	1.0	fixed		
+local:samp_size_unit	samp_size_unit	skos:exactMatch	FAIRe:samp_size_unit	samp_size_unit	semapv:ManualMappingCuration	1.0	fixed		
+local:footprintWKT	footprintWKT	skos:exactMatch	dwc:footprintWKT	footprintWKT	semapv:ManualMappingCuration	1.0	fixed		
+local:samp_collect_device	samp_collect_device	skos:exactMatch	FAIRe:samp_collect_device	samp_collect_device	semapv:ManualMappingCuration	1.0	fixed		
+local:georeferenceRemarks	georeferenceRemarks	skos:exactMatch	dwc:georeferenceRemarks	georeferenceRemarks	semapv:ManualMappingCuration	1.0	fixed		
+local:env_broad_scale	env_broad_scale	skos:exactMatch	FAIRe:env_broad_scale	env_broad_scale	semapv:ManualMappingCuration	1.0	fixed		
+local:env_local_scale	env_local_scale	skos:exactMatch	FAIRe:env_local_scale	env_local_scale	semapv:ManualMappingCuration	1.0	fixed		
+local:env_medium	env_medium	skos:exactMatch	FAIRe:env_medium	env_medium	semapv:ManualMappingCuration	1.0	fixed		
+local:filter_material	filter_material	skos:exactMatch	FAIRe:filter_material	filter_material	semapv:ManualMappingCuration	1.0	fixed		
+local:geo_loc_name	geo_loc_name	skos:exactMatch	FAIRe:geo_loc_name	geo_loc_name	semapv:ManualMappingCuration	1.0	fixed		
+local:maximumDepthInMeters	maximumDepthInMeters	skos:exactMatch	FAIRe:maximumDepthInMeters	maximumDepthInMeters	semapv:ManualMappingCuration	1.0	fixed		
+local:minimumDepthInMeters	minimumDepthInMeters	skos:exactMatch	FAIRe:minimumDepthInMeters	minimumDepthInMeters	semapv:ManualMappingCuration	1.0	fixed		
+local:samp_category	samp_category	skos:exactMatch	FAIRe:samp_category	samp_category	semapv:ManualMappingCuration	1.0	fixed		
+local:samp_store_sol	samp_store_sol	skos:exactMatch	FAIRe:samp_store_sol	samp_store_sol	semapv:ManualMappingCuration	1.0	fixed		
+local:samp_store_temp	samp_store_temp	skos:exactMatch	FAIRe:samp_store_temp	samp_store_temp	semapv:ManualMappingCuration	1.0	fixed		
+local:size_frac	size_frac	skos:exactMatch	FAIRe:size_frac	size_frac	semapv:ManualMappingCuration	1.0	fixed		
+local:neg_cont_type	neg_cont_type	skos:exactMatch	FAIRe:neg_cont_type	neg_cont_type	semapv:ManualMappingCuration	1.0	fixed		
+local:assay_name	assay_name	skos:exactMatch	FAIRe:assay_name	assay_name	semapv:ManualMappingCuration	1.0	fixed		

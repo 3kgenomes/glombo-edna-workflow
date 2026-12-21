@@ -1,0 +1,2 @@
+id,sampler_type,sampler_record,track,filter_map,manual_samples
+MOCK2027_V01,quokka_log,/datasets/work/hb-bacterial-genomes/work/eDNA/demo/mock_nextflow_live/inputs/MOCK_quokka.log,/datasets/work/hb-bacterial-genomes/work/eDNA/demo/mock_nextflow_live/inputs/MOCK_track.gpx,/datasets/work/hb-bacterial-genomes/work/eDNA/demo/mock_nextflow_live/plan/MOCK2027_V01_filter_map.csv,/datasets/work/hb-bacterial-genomes/work/eDNA/demo/mock_nextflow_live/inputs/MOCK_manual_samples.csv

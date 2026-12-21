@@ -1,0 +1,3 @@
+lib_id,assay_name,seq_run_id,filename,checksum_filename,input_read_count,output_read_count,wilderlab_uid
+WLSR9001_WV_100000_31190001,WV,9001,9001_WV_100000_31190001.fq.gz,0966dd66f38132f82bbb38b0113ad9fe,3,3,100000
+WLSR9001_CI_100000_31190002,CI,9001,9001_CI_100000_31190002.fq.gz,ec50ced2553df977cc323f066b841bf4,3,3,100000

@@ -1,0 +1,9 @@
+field	value
+AccountName	MOCK
+AssayPanel	MOCK two-assay panel
+JobID	999001
+JobReference	MOCK2027_V01
+MakeDataPublic	TRUE
+MethodsLink	https://doi.org/10.5281/zenodo.21288920
+NumberOfSamples	2
+SubmissionDate	2027-01-20

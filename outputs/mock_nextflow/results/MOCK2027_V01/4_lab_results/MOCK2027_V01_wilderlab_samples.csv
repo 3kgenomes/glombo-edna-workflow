@@ -1,0 +1,5 @@
+UID,ClientSampleID,CollectedBy,CollectionDate,Latitude,Longitude,VolumeFilteredML,EnvironmentType,ClientNotes,Assays,SampleType,samp_name,role
+100000,Wilderlab internal negative control,,,,,,Control,,"WV,CI",,,lab control
+900003,MOCK2027-C01,MOCK,2027-01-10,,,1000,Control,field negative control,"WV,CI",,MOCK2027-C01,sample
+900001,MOCK2027-001,MOCK,2027-01-10,,,4337,Marine,MOCK sample,"WV,CI",,MOCK2027-001,sample
+900002,MOCK2027-002,MOCK,2027-01-10,,,4374,Marine,MOCK sample,"WV,CI",,MOCK2027-002,sample

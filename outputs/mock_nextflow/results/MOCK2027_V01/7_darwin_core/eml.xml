@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.1/eml.xsd" packageId="MOCK2027_V01" system="http://gbif.org" scope="system" xml:lang="eng">
+  <dataset>
+    <alternateIdentifier>MOCK2027_V01</alternateIdentifier>
+    <title xml:lang="eng">MOCK eDNA voyage for workflow testing (not real data)</title>
+    <creator>
+      <individualName>
+        <givenName>Mock</givenName>
+        <surName>Person</surName>
+      </individualName>
+      <organizationName>MOCK</organizationName>
+    </creator>
+    <metadataProvider>
+      <organizationName>MOCK</organizationName>
+      <electronicMailAddress>mock.contact@example.org</electronicMailAddress>
+    </metadataProvider>
+    <pubDate>2026-12-10</pubDate>
+    <language>eng</language>
+    <abstract>
+      <para>Environmental DNA (metabarcoding) dataset from the project 'MOCK eDNA voyage for workflow testing (not real data)', comprising 2 samples collected in Australia between 2027-01-10 and 2027-01-10. Assays: WV, CI; target taxa: Vertebrates, Invertebrates. Metadata were recorded with the FAIR eDNA (FAIRe) checklist v1 and converted to Darwin Core.</para>
+    </abstract>
+    <keywordSet>
+      <keyword>environmental DNA</keyword>
+      <keyword>eDNA</keyword>
+      <keyword>Samplingevent</keyword>
+      <keyword>metabarcoding</keyword>
+      <keyword>16S rRNA (LSU mitochondria)</keyword>
+      <keyword>COI</keyword>
+      <keywordThesaurus>n/a</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>CC BY 4.0</para>
+    </intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Australia: Tasman Sea</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>147.677463</westBoundingCoordinate>
+          <eastBoundingCoordinate>147.881463</eastBoundingCoordinate>
+          <northBoundingCoordinate>-43.28202</northBoundingCoordinate>
+          <southBoundingCoordinate>-43.49802</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <singleDateTime>
+          <calendarDate>2027-01-10</calendarDate>
+        </singleDateTime>
+      </temporalCoverage>
+      <taxonomicCoverage>
+        <generalTaxonomicCoverage>Target taxa of the assays: Vertebrates, Invertebrates</generalTaxonomicCoverage>
+      </taxonomicCoverage>
+    </coverage>
+    <contact>
+      <organizationName>MOCK</organizationName>
+      <electronicMailAddress>mock.contact@example.org</electronicMailAddress>
+    </contact>
+    <methods>
+      <methodStep>
+        <description>
+          <para>Sample collection. env_broad_scale: marine biome [ENVO:00000447]; env_local_scale: sea surface layer [ENVO:01001581]; env_medium: sea water [ENVO:00002149]; samp_collect_device: Quokka (eDNA autosampler); samp_size: 4337 mL | 4374 mL</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Sample storage. samp_store_temp: -80; samp_store_sol: other: CTAB buffer</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Sample preparation. size_frac: 0.45; filter_material: polyethersulfone</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>PCR. targetTaxonomicAssay [WV]: Vertebrates; targetTaxonomicAssay [CI]: Invertebrates; target_gene [WV]: 16S rRNA (LSU mitochondria); target_gene [CI]: COI; pcr_primer_forward [WV]: GACGAGAAGACCCTWTGGAGC; pcr_primer_forward [CI]: DACWGGWTGAACWGTWTAYCCHCC; pcr_primer_reverse [WV]: CCRYGGTCGCCCCAAC; pcr_primer_reverse [CI]: GTTGTAATAAAATTAAYDGCYCCTARAATDGA; pcr_primer_name_forward [WV]: 16S_FishSyn_Short forward; pcr_primer_name_forward [CI]: mlCOIintF (modified); pcr_primer_name_reverse [WV]: 16S_FishSyn_Short reverse; pcr_primer_name_reverse [CI]: CIR; pcr_primer_reference_forward [WV]: https://doi.org/10.1002/edn3.93; pcr_primer_reference_forward [CI]: https://frontiersinzoology.biomedcentral.com/articles/10.1186/1742-9994-10-34; pcr_primer_reference_reverse [WV]: https://doi.org/10.1002/edn3.93; pcr_primer_reference_reverse [CI]: https://peerj.com/articles/16963/; nucl_acid_amp [WV]: https://doi.org/10.5281/zenodo.21288920; nucl_acid_amp [CI]: https://doi.org/10.5281/zenodo.21288920; pcr_cond [WV]: initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72_0.25;38; pcr_cond [CI]: initial denaturation:95_3;denaturation:95_0.083;annealing:45_0.167;elongation:72_0.25;38; annealingTemp [WV]: 58; annealingTemp [CI]: 45</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Library preparation sequencing. platform: ILLUMINA; instrument: Illumina NextSeq 1000 [OBI_0003606]; checksum_method: MD5</para>
+        </description>
+      </methodStep>
+      <sampling>
+        <studyExtent>
+          <description>
+            <para>2 eDNA sample(s) from Australia: Tasman Sea, 2027-01-10 to 2027-01-10.</para>
+          </description>
+        </studyExtent>
+        <samplingDescription>
+          <para>env_broad_scale: marine biome [ENVO:00000447]; env_local_scale: sea surface layer [ENVO:01001581]; env_medium: sea water [ENVO:00002149]; samp_collect_device: Quokka (eDNA autosampler); samp_size: 4337 mL | 4374 mL</para>
+        </samplingDescription>
+      </sampling>
+      <qualityControl>
+        <description>
+          <para>neg_cont_0_1: 1; pos_cont_0_1: 0</para>
+        </description>
+      </qualityControl>
+    </methods>
+    <project id="MOCK2027_V01">
+      <title>MOCK eDNA voyage for workflow testing (not real data)</title>
+      <personnel>
+        <individualName>
+          <givenName>Mock</givenName>
+          <surName>Person</surName>
+        </individualName>
+        <organizationName>MOCK</organizationName>
+        <role>pointOfContact</role>
+      </personnel>
+    </project>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <gbif>
+        <dateStamp>2026-12-10T15:50:41</dateStamp>
+        <hierarchyLevel>dataset</hierarchyLevel>
+      </gbif>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

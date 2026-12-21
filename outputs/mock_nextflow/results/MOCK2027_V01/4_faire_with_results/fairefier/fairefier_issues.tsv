@@ -1,0 +1,4 @@
+worksheet	level	record	term	input	type	message	suggested
+sampleMetadata	warning	ALL	coordinateUncertaintyInMeters			Extra term found that is not defined in the model. Please review to confirm whether it should be included.	
+sampleMetadata	warning	ALL	georeferenceRemarks			Extra term found that is not defined in the model. Please review to confirm whether it should be included.	
+sampleMetadata	warning	ALL	footprintWKT			Extra term found that is not defined in the model. Please review to confirm whether it should be included.	

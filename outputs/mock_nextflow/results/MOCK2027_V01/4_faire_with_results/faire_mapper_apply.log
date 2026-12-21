@@ -1,0 +1,122 @@
+FAIRe mapper: apply mapping 0.13.4
+
+Check the workbook before you submit it anywhere. FAIRe mapper matched and converted these values, and some may need correcting: this log lists every change, the values left out and the mandatory terms still empty. Run FAIRe-fier on the workbook too: it checks the format and the required fields, not whether the values are right.
+
+## Inputs
+
+- table: MOCK2027_V01_sample_table_for_faire.csv, 3 rows and 23 columns
+- crosswalk: MOCK2027_V01_crosswalk.sssom.tsv, 23 rows; applied: skos:exactMatch
+- assay type metabarcoding; sample types Water; project ID MOCK2027_V01; assays WV,CI
+- comments with each term's definition added to 337 term names, as FAIRe-ator adds them
+- drop-down lists added to 52 columns and rows, from the Drop-down values sheet, as FAIRe-ator adds them
+
+## Review
+
+- none
+
+## Columns written
+
+- 'samp_name' to samp_name (sampleMetadata)
+- 'eventDate' to eventDate (sampleMetadata)
+- 'decimalLatitude' to decimalLatitude (sampleMetadata): trailing zeros (-43.282020) are shown by the cell format but dropped from the stored number, so FAIRe-fier may count fewer decimal places
+- 'decimalLongitude' to decimalLongitude (sampleMetadata)
+- 'samp_size' to samp_size (sampleMetadata): trailing zeros (4337.0) are shown by the cell format but dropped from the stored number, so FAIRe-fier may count fewer decimal places
+- 'samp_size_unit' to samp_size_unit (sampleMetadata)
+- 'samp_collect_device' to samp_collect_device (sampleMetadata)
+- 'env_broad_scale' to env_broad_scale (sampleMetadata)
+- 'env_local_scale' to env_local_scale (sampleMetadata)
+- 'env_medium' to env_medium (sampleMetadata)
+- 'filter_material' to filter_material (sampleMetadata)
+- 'geo_loc_name' to geo_loc_name (sampleMetadata)
+- 'maximumDepthInMeters' to maximumDepthInMeters (sampleMetadata)
+- 'minimumDepthInMeters' to minimumDepthInMeters (sampleMetadata)
+- 'samp_category' to samp_category (sampleMetadata)
+- 'samp_store_sol' to samp_store_sol (sampleMetadata)
+- 'samp_store_temp' to samp_store_temp (sampleMetadata)
+- 'size_frac' to size_frac (sampleMetadata)
+- 'neg_cont_type' to neg_cont_type (sampleMetadata)
+- 'assay_name' to assay_name (sampleMetadata)
+- named after the MIxS or Darwin Core term confirmed in the crosswalk, as user-defined fields in sampleMetadata: 'coordinateUncertaintyInMeters' as coordinateUncertaintyInMeters (Darwin Core); 'footprintWKT' as footprintWKT (Darwin Core); 'georeferenceRemarks' as georeferenceRemarks (Darwin Core)
+
+## Project values
+
+- project_name = MOCK eDNA voyage for workflow testing (not real data) (projectMetadata)
+- project_contact = mock.contact@example.org (projectMetadata)
+- recordedBy = Mock Person (projectMetadata)
+- institution = MOCK (projectMetadata)
+- license = CC BY 4.0 (projectMetadata)
+- pos_cont_0_1 = 0 (projectMetadata)
+- checksum_method = MD5 (projectMetadata)
+- platform = ILLUMINA (projectMetadata)
+- instrument = Illumina NextSeq 1000 [OBI_0003606] (projectMetadata)
+- targetTaxonomicAssay = Vertebrates (projectMetadata, assay WV)
+- pcr_cond = initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72 (projectMetadata, assay WV)
+- annealingTemp = 58 (projectMetadata, assay WV)
+- target_gene = 16S rRNA (LSU mitochondria) (projectMetadata, assay WV)
+- pcr_primer_forward = GACGAGAAGACCCTWTGGAGC (projectMetadata, assay WV)
+- pcr_primer_reverse = CCRYGGTCGCCCCAAC (projectMetadata, assay WV)
+- pcr_primer_name_forward = 16S_FishSyn_Short forward (projectMetadata, assay WV)
+- pcr_primer_name_reverse = 16S_FishSyn_Short reverse (projectMetadata, assay WV)
+- pcr_primer_reference_forward = https://doi.org/10.1002/edn3.93 (projectMetadata, assay WV)
+- pcr_primer_reference_reverse = https://doi.org/10.1002/edn3.93 (projectMetadata, assay WV)
+- targetTaxonomicAssay = Invertebrates (projectMetadata, assay CI)
+- pcr_cond = initial denaturation:95_3;denaturation:95_0.083;annealing:45_0.167;elongation:72 (projectMetadata, assay CI)
+- annealingTemp = 45 (projectMetadata, assay CI)
+- target_gene = COI (projectMetadata, assay CI)
+- pcr_primer_forward = DACWGGWTGAACWGTWTAYCCHCC (projectMetadata, assay CI)
+- pcr_primer_reverse = GTTGTAATAAAATTAAYDGCYCCTARAATDGA (projectMetadata, assay CI)
+- pcr_primer_name_forward = mlCOIintF (modified) (projectMetadata, assay CI)
+- pcr_primer_name_reverse = CIR (projectMetadata, assay CI)
+- pcr_primer_reference_forward = https://frontiersinzoology.biomedcentral.com/articles/10.1186/1742-9994-10-34 (projectMetadata, assay CI)
+- pcr_primer_reference_reverse = https://peerj.com/articles/16963/ (projectMetadata, assay CI)
+- neg_cont_0_1 = 1 (projectMetadata)
+- nucl_acid_amp = https://doi.org/10.5281/zenodo.21288920 (projectMetadata, assay WV)
+- nucl_acid_amp = https://doi.org/10.5281/zenodo.21288920 (projectMetadata, assay CI)
+- pcr_0_1 = 1, as metabarcoding amplifies DNA by PCR
+- checkls_ver is written as the number 1, as the checklist defines it; the README sheet names the exact checklist (FAIRe_checklist_v1.0.2.xlsx)
+
+## Values from find method details
+
+- none
+
+## Commonly confused terms
+
+- targetTaxonomicAssay = Vertebrates (from the values for the whole project): Often confused with targetTaxonomicScope (the taxa the study set out to detect, which can be narrower than what the primers amplify; teleost fish for a fish survey that uses vertebrate primers). Does this describe what the primers amplify, or the taxa the study set out to detect? A fish survey with vertebrate primers has vertebrates as targetTaxonomicAssay and teleost fish as targetTaxonomicScope
+
+## Library tables
+
+- library_WV.csv: 3 rows; columns used: lib_id as lib_id, samp_name as samp_name, filename as filename, checksum_filename as checksum_filename, seq_run_id as seq_run_id, input_read_count as input_read_count
+- library_WV.csv: 3 rows for 3 samples, matched by sample name (3)
+- library_CI.csv: 3 rows; columns used: lib_id as lib_id, samp_name as samp_name, filename as filename, checksum_filename as checksum_filename, seq_run_id as seq_run_id, input_read_count as input_read_count
+- library_CI.csv: 3 rows for 3 samples, matched by sample name (3)
+- lib_id is the library name, assay_name and seq_run_id (e.g. WLSR9001_WV_900003_31190003_WV_9001), as FAIRe takes a library to be one amplicon of a sample
+- input_read_count for 6 libraries, from the library table's read count (ENA's read_count counts read pairs for paired libraries)
+
+## OTU and taxonomy tables
+
+- MOCK2027_V01_wilderlab_otu.csv: the column 'Target' gives each row's assay; 2 assays (WV, CI), each written as its own table
+- MOCK2027_V01_wilderlab_otu.csv (WV): samples as columns; 12 sequences or taxa, 3 samples
+- MOCK2027_V01_wilderlab_otu.csv (WV): the identifiers are DNA sequences; written as dna_sequence, with seq_id ASV1 ... ASV12
+- MOCK2027_V01_wilderlab_otu.csv (WV): taxonomy from the OTU table (ScientificName, Rank, TaxID)
+- MOCK2027_V01_wilderlab_otu.csv (WV): columns not used (no FAIRe taxonomy term): CommonName, Group
+- MOCK2027_V01_wilderlab_otu.csv (WV): 5 names given with their rank, written to their rank term
+- MOCK2027_V01_wilderlab_otu.csv (WV): written as otuFinal_WV and taxaFinal_WV (assay WV)
+- MOCK2027_V01_wilderlab_otu.csv (CI): samples as columns; 12 sequences or taxa, 3 samples
+- MOCK2027_V01_wilderlab_otu.csv (CI): the identifiers are DNA sequences; written as dna_sequence, with seq_id ASV1 ... ASV12
+- MOCK2027_V01_wilderlab_otu.csv (CI): taxonomy from the OTU table (ScientificName, Rank, TaxID)
+- MOCK2027_V01_wilderlab_otu.csv (CI): columns not used (no FAIRe taxonomy term): CommonName, Group
+- MOCK2027_V01_wilderlab_otu.csv (CI): 6 names given with their rank, written to their rank term
+- MOCK2027_V01_wilderlab_otu.csv (CI): written as otuFinal_CI and taxaFinal_CI (assay CI)
+- output_read_count, output_otu_num, otu_num_tax_assigned for 6 libraries, from MOCK2027_V01_wilderlab_otu.csv (WV) (WV), MOCK2027_V01_wilderlab_otu.csv (CI) (CI): the reads in each sample's column, the sequences with reads, and those of them named to any rank (scientificName)
+
+## Left out
+
+- none
+
+## Warnings
+
+- several assays: values from the table and the methods are in project_level; give any that differ between assays an assay column in the project values file, or move them to the assay columns
+
+## Mandatory terms with no value
+
+- none

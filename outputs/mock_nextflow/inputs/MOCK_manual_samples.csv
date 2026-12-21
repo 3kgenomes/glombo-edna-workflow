@@ -1,0 +1,2 @@
+samp_name,sample_type,sampling_start_utc,samp_size,samp_size_unit,wilderlab_uid,notes
+MOCK2027-C01,field negative control,2027-01-10T05:00:00Z,1000,mL,900003,MOCK control: clean water filtered on deck

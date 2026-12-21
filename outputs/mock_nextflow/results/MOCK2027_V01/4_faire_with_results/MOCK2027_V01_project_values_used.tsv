@@ -1,0 +1,33 @@
+term	value	assay
+project_name	MOCK eDNA voyage for workflow testing (not real data)	
+project_contact	mock.contact@example.org	
+recordedBy	Mock Person	
+institution	MOCK	
+license	CC BY 4.0	
+pos_cont_0_1	0	
+checksum_method	MD5	
+platform	ILLUMINA	
+instrument	Illumina NextSeq 1000 [OBI_0003606]	
+targetTaxonomicAssay	Vertebrates	WV
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72_0.25;38	WV
+annealingTemp	58	WV
+target_gene	16S rRNA (LSU mitochondria)	WV
+pcr_primer_forward	GACGAGAAGACCCTWTGGAGC	WV
+pcr_primer_reverse	CCRYGGTCGCCCCAAC	WV
+pcr_primer_name_forward	16S_FishSyn_Short forward	WV
+pcr_primer_name_reverse	16S_FishSyn_Short reverse	WV
+pcr_primer_reference_forward	https://doi.org/10.1002/edn3.93	WV
+pcr_primer_reference_reverse	https://doi.org/10.1002/edn3.93	WV
+targetTaxonomicAssay	Invertebrates	CI
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:45_0.167;elongation:72_0.25;38	CI
+annealingTemp	45	CI
+target_gene	COI	CI
+pcr_primer_forward	DACWGGWTGAACWGTWTAYCCHCC	CI
+pcr_primer_reverse	GTTGTAATAAAATTAAYDGCYCCTARAATDGA	CI
+pcr_primer_name_forward	mlCOIintF (modified)	CI
+pcr_primer_name_reverse	CIR	CI
+pcr_primer_reference_forward	https://frontiersinzoology.biomedcentral.com/articles/10.1186/1742-9994-10-34	CI
+pcr_primer_reference_reverse	https://peerj.com/articles/16963/	CI
+neg_cont_0_1	1	
+nucl_acid_amp	https://doi.org/10.5281/zenodo.21288920	WV
+nucl_acid_amp	https://doi.org/10.5281/zenodo.21288920	CI
