@@ -1,0 +1,18 @@
+field	value
+APIAccessAccount	
+AccountName	CSIRO
+AccountNumber	
+AssayPanel	Comprehensive marine panel
+ContactEmail	newton684@hotmail.com
+ContactName	Bere
+ContactPhone	0000 000 000
+JobID	615159
+JobNotes	SYNTHETIC DEMO REPORT. Not produced by Wilderlab. Built by make_wilderlab_report.py from the FASTQ archive; taxonomy by exact match to Wilderlab's example report. Never submit to NCBI or OBIS.
+JobReference	SYNTHDEMO2026_V01
+MakeDataPublic	FALSE
+MethodsLink	https://doi.org/10.5281/zenodo.21288920
+NumberOfSamples	1
+PurchaseOrder	
+Region	
+ResultsLink	
+SubmissionDate	

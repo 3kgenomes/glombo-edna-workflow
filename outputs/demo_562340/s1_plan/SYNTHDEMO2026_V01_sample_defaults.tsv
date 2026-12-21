@@ -1,0 +1,12 @@
+term	value
+env_broad_scale	marine biome [ENVO:00000447]
+env_local_scale	sea surface layer [ENVO:01001581]
+env_medium	sea water [ENVO:00002149]
+filter_material	polyethersulfone
+geo_loc_name	Australia: Tasman Sea
+maximumDepthInMeters	5
+minimumDepthInMeters	5
+samp_category	sample
+samp_store_sol	other: CTAB buffer
+samp_store_temp	-80
+size_frac	0.45

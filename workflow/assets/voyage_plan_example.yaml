@@ -1,0 +1,52 @@
+# Voyage plan: fill in on land before departure, then run   plan_voyage.py plan.yaml --registry assets/assay_registry_wilderlab.tsv --outdir plan
+# Lines starting with # are notes. Leave a value empty if you do not know it yet; the plan check lists what is missing.
+voyage_id: MOCK2027_V01            # used as the project ID and in file names; letters, digits, _ and - only
+
+project:                           # FAIRe project-level terms
+  project_name: MOCK eDNA voyage for workflow testing (not real data)
+  project_contact: mock.contact@example.org
+  recordedBy: Mock Person
+  institution: MOCK
+  license: CC BY 4.0
+  neg_cont_0_1: 0                  # 1 if negative controls are included
+  pos_cont_0_1: 0
+  checksum_method: MD5
+  platform: ILLUMINA               # sequencing details: ask the lab if unsure
+  instrument: "Illumina NextSeq 1000 [OBI_0003606]"
+
+assays: [WV, CI]                   # codes from the assay registry
+
+filters:                           # one sample name per Quokka filter position
+  count: 2                         # number of filters loaded
+  prefix: MOCK2027-                # names become MOCK2027-001, MOCK2027-002 ...
+  first_number: 1
+  digits: 3
+  first_filter_no: 1               # Quokka position of the first filter
+  # sample_names: [HF2603002-086, HF2603002-087]   # or list pre-printed tube IDs here instead of count/prefix
+  wilderlab_uids: [900001, 900002]   # kit/UID barcode on each filter, in loading order; or leave out and fill the filter map later
+
+sample_defaults:                   # FAIRe sample-level terms that are the same for every sample
+  samp_category: sample
+  geo_loc_name: "Australia: Tasman Sea"
+  env_broad_scale: "marine biome [ENVO:00000447]"
+  env_local_scale: "sea surface layer [ENVO:01001581]"
+  env_medium: "sea water [ENVO:00002149]"
+  minimumDepthInMeters: 5          # depth of the Quokka water intake
+  maximumDepthInMeters: 5
+  samp_store_temp: -80
+  samp_store_sol: "other: CTAB buffer"
+  size_frac: 0.45
+  filter_material: polyethersulfone
+
+wilderlab:                         # job details for the Wilderlab sample submission sheet (filters)
+  ContactName: Mock Person
+  ContactEmail: mock.contact@example.org
+  Country: Australia
+  AssayPanel: Comprehensive marine panel
+  DataOwner: MOCK
+  DataAvailability: Private
+  EnvironmentType: Marine
+  BillingName: Mock Person
+  BillingEmail: mock.billing@example.org
+  BillingAddress: 1 Mock Street
+  ContactPhone: "0000 000 000"

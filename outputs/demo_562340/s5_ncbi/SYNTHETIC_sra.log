@@ -1,0 +1,195 @@
+
+Running SRA mode...
+
+============================================================
+FAIRE2SRA - SRA MODE
+============================================================
+Using bundled SRA template: /datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/docs/NCBI_SRA_Metadata_Template.xlsx
+Do you want to use a config file from a previous run? [y/N]: N
+Loaded template configuration from: /datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/docs/SRA_config_file_template.yaml
+Using template as base. Interactive prompts will update: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_sra_config.yaml
+Template file remains unchanged: /datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/docs/SRA_config_file_template.yaml
+Reading SRA template from: /datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/docs/NCBI_SRA_Metadata_Template.xlsx
+Using SRA sheet: 'SRA_data'
+Info: No platform values found in SRA template. Using standard NCBI platform list.
+Info: No instrument_model values found in SRA template. Using standard NCBI instrument model list.
+
+Creating SRA metadata file: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_sra.tsv
+
+Reading sample metadata from: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHDEMO2026_V01_FAIRe.input_for_faire2ncbi.xlsx
+
+==================================================
+BIOPROJECT HANDLING
+==================================================
+No bioproject information detected. Will create a single combined SRA metadata file.
+
+==================================================
+LIB_ID SELECTION
+==================================================
+Do you want to use all lib_id (fastq files) or only specific ones? [all/specific]: all
+Processing 10 rows from 10 selected lib_id values across 7 assays.
+
+==================================================
+FILTER BY EXPERIMENT RUN METADATA (associatedSequences)
+==================================================
+Note: 'blank' means empty/missing cells only; literal NA is not blank. Duplicate samp_name: every row must be blank — e.g. 3 rows with (NA, NA, blank) does not qualify; blank_only excludes that samp_name entirely.
+Do you want to keep all samples in the BioSample output, or only samp_name values that have blank/NA associatedSequences in the experimentRunMetadata sheet? [all/blank_only]: all
+Keeping all samples (no filter by experimentRunMetadata associatedSequences).
+
+==================================================
+TITLE CREATION
+==================================================
+Creating titles for each library_ID using assay_name and sampleMetadata fields: samp_name, geo_loc_name
+Successfully created 10 library titles with full metadata.
+
+==================================================
+LIBRARY FIELD CONFIGURATION
+==================================================
+
+Library Strategy:
+  Default value: AMPLICON
+  Use default value or choose from allowed values for library_strategy? [DEFAULT/Other]: DEFAULT
+  Using default value: AMPLICON
+
+Library Source:
+  Default value: METAGENOMIC
+  Use default value or choose from allowed values for library_source? [DEFAULT/Other]: DEFAULT
+  Using default value: METAGENOMIC
+
+Library Selection:
+  Default value: PCR
+  Use default value or choose from allowed values for library_selection? [DEFAULT/Other]: DEFAULT
+  Using default value: PCR
+
+==================================================
+PLATFORM VALUES CONFIGURATION
+==================================================
+Project-level platform: ILLUMINA
+  Platform value 'ILLUMINA' used for assay 'BU' (project-level only)
+  Platform value 'ILLUMINA' used for assay 'CI' (project-level only)
+  Platform value 'ILLUMINA' used for assay 'GD' (project-level only)
+  Platform value 'ILLUMINA' used for assay 'HD' (project-level only)
+  Platform value 'ILLUMINA' used for assay 'RV' (project-level only)
+  Platform value 'ILLUMINA' used for assay 'UM' (project-level only)
+  Platform value 'ILLUMINA' used for assay 'WV' (project-level only)
+
+Final platform values determined:
+  BU: ILLUMINA
+  CI: ILLUMINA
+  GD: ILLUMINA
+  HD: ILLUMINA
+  RV: ILLUMINA
+  UM: ILLUMINA
+  WV: ILLUMINA
+
+==================================================
+INSTRUMENT MODEL VALUES CONFIGURATION
+==================================================
+Project-level instrument model: Illumina NextSeq 1000 [OBI_0003606]
+  Instrument model value 'Illumina NextSeq 1000 [OBI_0003606]' used for assay 'BU' (project-level only)
+  Instrument model value 'Illumina NextSeq 1000 [OBI_0003606]' used for assay 'CI' (project-level only)
+  Instrument model value 'Illumina NextSeq 1000 [OBI_0003606]' used for assay 'GD' (project-level only)
+  Instrument model value 'Illumina NextSeq 1000 [OBI_0003606]' used for assay 'HD' (project-level only)
+  Instrument model value 'Illumina NextSeq 1000 [OBI_0003606]' used for assay 'RV' (project-level only)
+  Instrument model value 'Illumina NextSeq 1000 [OBI_0003606]' used for assay 'UM' (project-level only)
+  Instrument model value 'Illumina NextSeq 1000 [OBI_0003606]' used for assay 'WV' (project-level only)
+
+Final instrument model values determined:
+  BU: Illumina NextSeq 1000 [OBI_0003606]
+  CI: Illumina NextSeq 1000 [OBI_0003606]
+  GD: Illumina NextSeq 1000 [OBI_0003606]
+  HD: Illumina NextSeq 1000 [OBI_0003606]
+  RV: Illumina NextSeq 1000 [OBI_0003606]
+  UM: Illumina NextSeq 1000 [OBI_0003606]
+  WV: Illumina NextSeq 1000 [OBI_0003606]
+
+==================================================
+VALIDATING PLATFORM VALUES AGAINST SRA TEMPLATE
+==================================================
+All assays have the same platform value: 'ILLUMINA'
+
+==================================================
+VALIDATING INSTRUMENT MODEL VALUES AGAINST SRA TEMPLATE
+==================================================
+All assays have the same instrument model value: 'Illumina NextSeq 1000 [OBI_0003606]'
+Info: Filtering instruments for platform 'ILLUMINA'
+
+==================================================
+VALIDATION: INSTRUMENT_MODEL VALUE
+==================================================
+Value from FAIRe metadata: 'Illumina NextSeq 1000 [OBI_0003606]'
+This value is not found in the SRA template allowed values.
+
+Showing instruments for platform 'ILLUMINA':
+   1. HiSeq X Five
+   2. HiSeq X Ten
+   3. Illumina Genome Analyzer
+   4. Illumina Genome Analyzer II
+   5. Illumina Genome Analyzer IIx
+   6. Illumina HiScanSQ
+   7. Illumina HiSeq 1000
+   8. Illumina HiSeq 1500
+   9. Illumina HiSeq 2000
+  10. Illumina HiSeq 2500
+  11. Illumina HiSeq 3000
+  12. Illumina HiSeq 4000
+  13. Illumina HiSeq X
+  14. Illumina MiSeq
+  15. Illumina MiniSeq
+  16. Illumina NovaSeq 6000
+  17. Illumina NovaSeq X
+  18. Illumina NovaSeq X Plus
+  19. Illumina iSeq 100
+  20. NextSeq 1000
+  21. NextSeq 2000
+  22. NextSeq 500
+  23. NextSeq 550
+
+Enter instrument_model value (number 1-23, exact value, or press Enter to keep 'Illumina NextSeq 1000 [OBI_0003606]'): NextSeq 1000
+Selected: NextSeq 1000
+
+==================================================
+FILETYPE DISTRIBUTION SUMMARY
+==================================================
+Unique filetype values used: fastq
+
+Filetype distribution:
+  fastq: 10 samples (100.0%)
+
+==================================================
+DESCRIPTION CREATION
+==================================================
+Creating descriptions for each assay using projectMetadata fields:
+
+BU:
+  Metabarcoding of 18S rRNA (SSU eukaryote) gene V9 region using PCR primers 1389F (TTGTACACACCGCCC) and 1510R (CCTTCYGCAGGTTCACCTAC) using protocol at https://doi.org/10.5281/zenodo.21288920
+
+CI:
+  Metabarcoding of COI gene NA region using PCR primers mlCOIintF (modified) (DACWGGWTGAACWGTWTAYCCHCC) and CIR (GTTGTAATAAAATTAAYDGCYCCTARAATDGA) using protocol at https://doi.org/10.5281/zenodo.21288920
+
+GD:
+  Metabarcoding of ITS gene ITS2 region using PCR primers SCLER5.8SForw (GARTCTTTGAACGCAAATGGC) and Acro874_Rev (TCGCCGTTACTGAGGGAATC) using protocol at https://doi.org/10.5281/zenodo.21288920
+
+HD:
+  Metabarcoding of 16S rRNA (LSU mitochondria) gene NA region using PCR primers MiDeca-F (GGACGATAAGACCCTATAAA) and MiDeca-R (ACGCTGTTATCCCTAAAGT) using protocol at https://doi.org/10.5281/zenodo.21288920
+
+RV:
+  Metabarcoding of 12S rRNA (SSU mitochondria) gene NA region using PCR primers 12S-V5-F (TTAGATACCCCACTATGC) and 12S-V5-R (TAGAACAGGCTCCTCTAG) using protocol at https://doi.org/10.5281/zenodo.21288920
+
+UM:
+  Metabarcoding of 16S rRNA (SSU prokaryote) gene V5 region using PCR primers U785F (GGATTAGATACCCTGGTA) and U907R (CCGTCAATTCMTTTRAGTTT) using protocol at https://doi.org/10.5281/zenodo.21288920
+
+WV:
+  Metabarcoding of 16S rRNA (LSU mitochondria) gene NA region using PCR primers 16S_FishSyn_Short forward (GACGAGAAGACCCTWTGGAGC) and 16S_FishSyn_Short reverse (CCRYGGTCGCCCCAAC) using protocol at https://doi.org/10.5281/zenodo.21288920
+
+==================================================
+WRITING SRA METADATA
+==================================================
+Created SRA metadata with 10 rows and 17 columns
+Successfully mapped metadata for 10 samples
+
+Output file path: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_sra.tsv
+Successfully wrote SRA metadata to: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_sra.tsv
+Configuration saved to: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_sra_config.yaml
+Created new configuration file: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_sra_config.yaml
+Final timestamp: 2026-12-09T17:21:01.619485

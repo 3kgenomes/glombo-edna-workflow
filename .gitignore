@@ -1,0 +1,8 @@
+work/
+.nextflow*
+__pycache__/
+testdb/
+# unpacked copies of the archive that is already in demo/files
+fastq_archive/
+fastq_for_ncbi/
+received_from_lab/*.zip

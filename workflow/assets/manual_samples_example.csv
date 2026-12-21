@@ -1,0 +1,3 @@
+samp_name,sample_type,sampling_start_utc,sampling_end_utc,samp_size,samp_size_unit,wilderlab_uid,decimalLatitude,decimalLongitude,samp_collect_device,notes
+HF0000000-C01,field negative control,2027-01-10T05:00:00Z,,1000,mL,500010,,,syringe,Deionised water filtered on deck
+HF0000000-050,sample,2027-01-10T06:10:00Z,2027-01-10T06:25:00Z,2000,mL,500011,,,Niskin bottle,Filtered by hand; position taken from the vessel track

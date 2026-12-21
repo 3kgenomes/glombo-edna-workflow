@@ -1,0 +1,98 @@
+# FAIRe2SRA Configuration File
+# This file contains all user responses from the FAIRe2SRA script
+# Generated automatically - do not edit manually unless you understand the structure
+
+command: /datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/scripts/FAIRe2NCBI.py SRA --FAIReMetadata /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHDEMO2026_V01_FAIRe.input_for_faire2ncbi.xlsx --force --SRA_Metadata /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_sra.tsv
+date_time: '2026-12-09T17:21:01.619485'
+
+# =============================================================================
+# CONFIGURATION FILE HANDLING
+# =============================================================================
+# File overwrite prompts
+CONFIGURATION_FILE_HANDLING:
+  'Configuration file PATH already exists. Do you want to overwrite it? [y/N]:': ''
+
+# =============================================================================
+# OUTPUT FILE OVERWRITE
+# =============================================================================
+# Output file overwrite prompts
+OUTPUT_FILE_OVERWRITE:
+  'File PATH already exists. Overwrite? [y/N]:': ''
+
+# =============================================================================
+# ASSAY SELECTION
+# =============================================================================
+# Assay selection and filtering
+ASSAY_SELECTION:
+  'Do you want to use all assays or only specific ones? [all/specific]:': 'all'
+  'Selected assays:': ''
+
+# =============================================================================
+# LIBRARY FIELD CONFIGURATION
+# =============================================================================
+# Library strategy, source, and selection settings
+LIBRARY_FIELD_CONFIGURATION:
+  'Use default value or choose from allowed values? [DEFAULT/Other]:':
+    '  Use default value or choose from allowed values for library_strategy? [DEFAULT/Other]: ': 'DEFAULT'
+    '  Use default value or choose from allowed values for library_source? [DEFAULT/Other]: ': 'DEFAULT'
+    '  Use default value or choose from allowed values for library_selection? [DEFAULT/Other]: ': 'DEFAULT'
+    'Use default value or choose from allowed values for library_strategy? [DEFAULT/Other]:': 'DEFAULT'
+    'Use default value or choose from allowed values for library_source? [DEFAULT/Other]:': 'DEFAULT'
+    'Use default value or choose from allowed values for library_selection? [DEFAULT/Other]:': 'DEFAULT'
+  'Enter FIELD_NAME value (number or term):':
+    '  Enter library_strategy value (number or term): ': ''
+    '  Enter library_source value (number or term): ': ''
+    '  Enter library_selection value (number or term): ': ''
+
+# =============================================================================
+# PLATFORM VALUES CONFIGURATION
+# =============================================================================
+# Platform value choices per assay
+PLATFORM_VALUES_CONFIGURATION:
+  'Which one do you want to use? [Assay/Project]:':
+  'Enter platform value (number or name):':
+
+# =============================================================================
+# INSTRUMENT MODEL VALUES CONFIGURATION
+# =============================================================================
+# Instrument model choices per assay
+INSTRUMENT_MODEL_VALUES_CONFIGURATION:
+  'Which one do you want to use? [Assay/Project]:': ''
+  'No instrument model value found for assay. Do you want to add a value manually? [y/N]:':
+  'Enter instrument model number or type Other value:':
+
+# =============================================================================
+# EXPERIMENT RUN METADATA FILTER
+# =============================================================================
+# Optional filter by blank associatedSequences in experimentRunMetadata after assay selection
+EXPERIMENT_RUN_METADATA_FILTER:
+  'Do you want to keep all samples in the BioSample output, or only samp_name values that have blank/NA associatedSequences in the experimentRunMetadata sheet? [all/blank_only]:': 'all'
+
+# =============================================================================
+# GENERATED FILES TRACKING
+# =============================================================================
+# List of files created by the script
+generated_files:
+- file_path: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_sra.tsv
+  description: SRA metadata file
+  timestamp: '2026-12-09T17:21:01.619468'
+
+# =============================================================================
+# NOTES ON USAGE
+# =============================================================================
+# This configuration file contains all user responses from the FAIRe2SRA script.
+# 
+# Key sections:
+# - CONFIGURATION_FILE_HANDLING: File overwrite prompts
+# - OUTPUT_FILE_OVERWRITE: Output file overwrite prompts
+# - ASSAY_SELECTION: Assay selection and filtering
+# - LIBRARY_FIELD_CONFIGURATION: Library strategy, source, and selection settings
+# - PLATFORM_VALUES_CONFIGURATION: Platform value choices per assay
+# - INSTRUMENT_MODEL_VALUES_CONFIGURATION: Instrument model choices per assay
+# - EXPERIMENT_RUN_METADATA_FILTER: Filter SRA rows by experimentRunMetadata associatedSequences
+# - generated_files: List of files created by the script
+# 
+# To reuse this configuration:
+# 1. Run the script with --config_file path/to/this/file.yaml
+# 2. The script will use saved answers and skip prompts
+# 3. Only missing answers will prompt for user input

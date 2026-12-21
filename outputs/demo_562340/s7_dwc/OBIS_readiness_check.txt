@@ -1,0 +1,5 @@
+OBIS readiness check: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s7_dwc
+events 2, occurrences 3308, dna rows 3308, emof rows 72
+RESULT: NOT READY (1 errors, 0 warnings)
+
+ERROR  occurrence.csv: 27 rows without scientificNameID (no WoRMS match): Roseobacteraceae (3); Pseudomonadati (3); Picomonas (2); Rattus rattus or tanezumi (1); Halobacteriovorax (1); Leptotrichiaceae (1); Cellvibrionaceae (1); Psychrosphaera (1)

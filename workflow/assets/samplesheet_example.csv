@@ -1,0 +1,3 @@
+id,sampler_type,sampler_record,track,filter_map,track_format,track_tz,quokka_tz,quokka_date_order
+IN2026_T02,sample_log,/data/IN2026_T02_sample_log.csv,/data/IN2026_T02_uwy_data.csv,,underway,UTC,,
+EXAMPLE_Q1,quokka_log,/data/edna_sampler_log_example.log,/data/VoyageLog20260828080358.csv,/data/filter_map.csv,voyagelog,UTC,UTC,dmy

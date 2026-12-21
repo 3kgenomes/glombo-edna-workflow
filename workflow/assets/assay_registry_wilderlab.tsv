@@ -1,0 +1,248 @@
+term	value	assay
+targetTaxonomicAssay	Vertebrates	WV
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72_0.25;38	WV
+annealingTemp	58	WV
+target_gene	16S rRNA (LSU mitochondria)	WV
+pcr_primer_forward	GACGAGAAGACCCTWTGGAGC	WV
+pcr_primer_reverse	CCRYGGTCGCCCCAAC	WV
+pcr_primer_name_forward	16S_FishSyn_Short forward	WV
+pcr_primer_name_reverse	16S_FishSyn_Short reverse	WV
+pcr_primer_reference_forward	https://doi.org/10.1002/edn3.93	WV
+pcr_primer_reference_reverse	https://doi.org/10.1002/edn3.93	WV
+targetTaxonomicAssay	Vertebrates	RV
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72_0.25;38	RV
+annealingTemp	58	RV
+target_gene	12S rRNA (SSU mitochondria)	RV
+pcr_primer_forward	TTAGATACCCCACTATGC	RV
+pcr_primer_reverse	TAGAACAGGCTCCTCTAG	RV
+pcr_primer_name_forward	12S-V5-F	RV
+pcr_primer_name_reverse	12S-V5-R	RV
+pcr_primer_reference_forward	https://doi.org/10.1093/nar/gkr732	RV
+pcr_primer_reference_reverse	https://doi.org/10.1093/nar/gkr732	RV
+targetTaxonomicAssay	Invertebrates	CI
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:45_0.167;elongation:72_0.25;38	CI
+annealingTemp	45	CI
+target_gene	COI	CI
+pcr_primer_forward	DACWGGWTGAACWGTWTAYCCHCC	CI
+pcr_primer_reverse	GTTGTAATAAAATTAAYDGCYCCTARAATDGA	CI
+pcr_primer_name_forward	mlCOIintF (modified)	CI
+pcr_primer_name_reverse	CIR	CI
+pcr_primer_reference_forward	https://frontiersinzoology.biomedcentral.com/articles/10.1186/1742-9994-10-34	CI
+pcr_primer_reference_reverse	https://peerj.com/articles/16963/	CI
+pcr_primer_forward	GGGCAATCCTGAGCCAA	TP
+pcr_primer_reverse	CCATTGAGTCTCTGCACCTATC	TP
+pcr_primer_name_forward	trnL-g	TP
+pcr_primer_name_reverse	trnL-h	TP
+pcr_primer_reference_forward	https://doi.org/10.1093/nar/gkl938	TP
+pcr_primer_reference_reverse	https://doi.org/10.1093/nar/gkl938	TP
+annealingTemp	52	TP
+targetTaxonomicAssay	Vascular plants trnL	TP
+targetTaxonomicAssay	Eukaryotes and bacteria	BU
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38	BU
+annealingTemp	52	BU
+target_gene	18S rRNA (SSU eukaryote)	BU
+target_subfragment	V9	BU
+pcr_primer_forward	TTGTACACACCGCCC	BU
+pcr_primer_reverse	CCTTCYGCAGGTTCACCTAC	BU
+pcr_primer_name_forward	1389F	BU
+pcr_primer_name_reverse	1510R	BU
+pcr_primer_reference_forward	10.1371/journal.pone.0006372	BU
+pcr_primer_reference_reverse	10.1371/journal.pone.0006372	BU
+targetTaxonomicAssay	Eukaryotes	BE
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38	BE
+annealingTemp	52	BE
+target_gene	18S rRNA (SSU eukaryote)	BE
+target_subfragment	V9	BE
+pcr_primer_forward	CCCTGCCHTTTGTACACAC	BE
+pcr_primer_reverse	CCTTCYGCAGGTTCACCTAC	BE
+pcr_primer_name_forward	1380F	BE
+pcr_primer_name_reverse	1510R	BE
+pcr_primer_reference_forward	10.1371/journal.pone.0006372	BE
+pcr_primer_reference_reverse	10.1371/journal.pone.0006372	BE
+targetTaxonomicAssay	Bacteria	UM
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38	UM
+annealingTemp	52	UM
+target_gene	16S rRNA (SSU prokaryote)	UM
+target_subfragment	V5	UM
+pcr_primer_forward	GGATTAGATACCCTGGTA	UM
+pcr_primer_reverse	CCGTCAATTCMTTTRAGTTT	UM
+pcr_primer_name_forward	U785F	UM
+pcr_primer_name_reverse	U907R	UM
+pcr_primer_reference_forward	doi:10.1128/JCM.00670-06	UM
+pcr_primer_reference_reverse	doi: 10.1073/pnas.82.20.6955	UM
+pcr_primer_forward	GTGAACCTGCGGAAGGATC	GV
+pcr_primer_reverse	GATATCCGTTGCCGAGAGTC	GV
+pcr_primer_name_forward	MicroSSU	GV
+pcr_primer_name_reverse	ITS1-F	GV
+pcr_primer_reference_forward	doi:10.1128/AEM.01978-10	GV
+pcr_primer_reference_reverse	https://doi.org/10.1371/journal.pone.0035643	GV
+annealingTemp	52	GV
+targetTaxonomicAssay	Vascular plants ITS1	GV
+assay_comment	Wilderlab: read in a single direction, trimmed at 150 bp	GV
+targetTaxonomicAssay	Crustaceans	HD
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:55_0.167;elongation:72_0.25;38	HD
+annealingTemp	55	HD
+target_gene	16S rRNA (LSU mitochondria)	HD
+pcr_primer_forward	GGACGATAAGACCCTATAAA	HD
+pcr_primer_reverse	ACGCTGTTATCCCTAAAGT	HD
+pcr_primer_name_forward	MiDeca-F	HD
+pcr_primer_name_reverse	MiDeca-R	HD
+pcr_primer_reference_forward	https://mbmg.pensoft.net/article/33835/	HD
+pcr_primer_reference_reverse	https://mbmg.pensoft.net/article/33835/	HD
+assay_comment	Wilderlab: read in a single direction, trimmed at 150 bp	HD
+targetTaxonomicAssay	General eukaryote	BX
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38	BX
+annealingTemp	52	BX
+target_gene	18S rRNA (SSU eukaryote)	BX
+pcr_primer_forward	GCCAGTAGTCATATGCTTGTCT	BX
+pcr_primer_reverse	GCCTGCTGCCTTCCTT	BX
+pcr_primer_name_forward	18S_uni_1F	BX
+pcr_primer_name_reverse	18S_uni_400R	BX
+pcr_primer_reference_forward	https://doi.org/10.1371/journal.pone.0073935	BX
+pcr_primer_reference_reverse	https://doi.org/10.1371/journal.pone.0073935	BX
+assay_comment	Wilderlab: read in a single direction, trimmed at 150 bp	BX
+pcr_primer_forward	TTDTAAAAGMCGAGAAGACCC	WG
+pcr_primer_reverse	CSCTGTTATCCCYRCGGTA	WG
+pcr_primer_name_forward	Vene01_F	WG
+pcr_primer_name_reverse	Vene01_R	WG
+pcr_primer_reference_forward	https://link.springer.com/article/10.1007/s10750-020-04260-8	WG
+pcr_primer_reference_reverse	https://link.springer.com/article/10.1007/s10750-020-04260-8	WG
+annealingTemp	55	WG
+targetTaxonomicAssay	Venerid clams 16S	WG
+targetTaxonomicAssay	Coral	GD
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38	GD
+annealingTemp	52	GD
+target_gene	ITS	GD
+target_subfragment	ITS2	GD
+pcr_primer_forward	GARTCTTTGAACGCAAATGGC	GD
+pcr_primer_reverse	TCGCCGTTACTGAGGGAATC	GD
+pcr_primer_name_forward	SCLER5.8SForw	GD
+pcr_primer_name_reverse	Acro874_Rev	GD
+pcr_primer_reference_forward	https://link.springer.com/article/10.1007/s00338-018-01762-9	GD
+pcr_primer_reference_reverse	https://link.springer.com/article/10.1007/s00338-019-01875-9	GD
+assay_comment	Wilderlab: read in a single direction, trimmed at 150 bp	GD
+pcr_primer_forward	GARTCTTTGAACGCAAATGGC	GC
+pcr_primer_reverse	GCTTATTAATATGCTTAAATTCAGCG	GC
+pcr_primer_name_forward	SCLER5.8SForw	GC
+pcr_primer_name_reverse	SCLER28SRev	GC
+pcr_primer_reference_forward	https://link.springer.com/article/10.1007/s00338-018-01762-9	GC
+pcr_primer_reference_reverse	https://link.springer.com/article/10.1007/s00338-018-01762-9	GC
+annealingTemp	52	GC
+targetTaxonomicAssay	Coral ITS2	GC
+assay_comment	Wilderlab: read in a single direction, trimmed at 150 bp	GC
+pcr_primer_forward	AAGAAGACCCCGTGCARC	WO
+pcr_primer_reverse	CTGTTATCCCCGGCGTAAC	WO
+pcr_primer_name_forward	NOyster16SF	WO
+pcr_primer_name_reverse	NOyster16SR	WO
+pcr_primer_reference_forward	https://doi.org/10.1016/j.ecss.2024.108722	WO
+pcr_primer_reference_reverse	https://doi.org/10.1016/j.ecss.2024.108722	WO
+annealingTemp	58	WO
+targetTaxonomicAssay	Oysters 16S	WO
+assay_comment	Wilderlab: read in a single direction, trimmed at 150 bp	WO
+pcr_primer_forward	TATATAATGTTATTGTAACRGCGC	EA
+pcr_primer_reverse	CCCARCATCAAAGGAATCAAYCA	EA
+pcr_primer_name_forward	EAF	EA
+pcr_primer_name_reverse	EAR	EA
+pcr_primer_reference_forward	Wilderlab in house	EA
+pcr_primer_reference_reverse	Wilderlab in house	EA
+annealingTemp	58	EA
+targetTaxonomicAssay	Echyridella freshwater mussels COI	EA
+pcr_primer_forward	GCAATYTCCCAGTATCARACACC	XG
+pcr_primer_reverse	GCAGCAAGMACGGGGAG	XG
+pcr_primer_name_forward	XGF	XG
+pcr_primer_name_reverse	XGR	XG
+pcr_primer_reference_forward	Wilderlab in house	XG
+pcr_primer_reference_reverse	Wilderlab in house	XG
+annealingTemp	58	XG
+targetTaxonomicAssay	Gobiomorphus fish COI	XG
+pcr_primer_forward	GGAAGTAAAAGTCGTAACAAGG	GF
+pcr_primer_reverse	CAAGAGATCCGTTGYTGAAAGTK	GF
+pcr_primer_name_forward	Fung02F/ITS5	GF
+pcr_primer_name_reverse	Fung02R	GF
+pcr_primer_reference_forward	https://www.researchgate.net/publication/262687766_Amplification_and_Direct_Sequencing_of_Fungal_Ribosomal_RNA_Genes_for_Phylogenetics	GF
+pcr_primer_reference_reverse	https://doi.org/10.1093/oso/9780198767220.001.0001	GF
+annealingTemp	52	GF
+targetTaxonomicAssay	Fungi ITS1	GF
+assay_comment	Wilderlab: read in a single direction, trimmed at 150 bp	GF
+pcr_primer_forward	CTTCTTCAGGTGGAACTCCAG	MZ
+pcr_primer_reverse	GTCACCACAAACAGAGACTAAAGCAAGT	MZ
+pcr_primer_name_forward	rbcL19b	MZ
+pcr_primer_name_reverse	rbcLZ1 (modified)	MZ
+pcr_primer_reference_forward	DOI 10.1002/ajp.20384	MZ
+pcr_primer_reference_reverse	DOI 10.1002/ajp.20384	MZ
+annealingTemp	52	MZ
+targetTaxonomicAssay	Vascular plants rbcL	MZ
+pcr_primer_forward	CAACTCGACCAGTTGCTAC	TD
+pcr_primer_reverse	ACTGTGGATAATGCAATACCTTTACCTC	TD
+pcr_primer_name_forward	TDF	TD
+pcr_primer_name_reverse	TDR	TD
+pcr_primer_reference_forward	Wilderlab in house	TD
+pcr_primer_reference_reverse	Wilderlab in house	TD
+annealingTemp	55	TD
+targetTaxonomicAssay	Invasive Caulerpa tufA	TD
+pcr_primer_forward	CAGCAATACCCTAGACAAGG	XO
+pcr_primer_reverse	CGCTTCAATGGCTGCGC	XO
+pcr_primer_name_forward	OAcr_F	XO
+pcr_primer_name_reverse	OAcr_R	XO
+pcr_primer_reference_forward	https://doi.org/10.1111/2041-210X.12951	XO
+pcr_primer_reference_reverse	https://doi.org/10.1111/2041-210X.12951	XO
+annealingTemp	58	XO
+targetTaxonomicAssay	Platypus D-loop	XO
+pcr_primer_forward	CGTGCCAGCCACCGCG	LM
+pcr_primer_reverse	GGGTATCTAATCCYAGTTTG	LM
+pcr_primer_name_forward	MarVer1-F	LM
+pcr_primer_name_reverse	MarVer1-R	LM
+pcr_primer_reference_forward	https://onlinelibrary.wiley.com/doi/full/10.1002/edn3.72	LM
+pcr_primer_reference_reverse	https://onlinelibrary.wiley.com/doi/full/10.1002/edn3.72	LM
+annealingTemp	55	LM
+targetTaxonomicAssay	Vertebrate 12S MarVer1	LM
+pcr_primer_forward	GGTAAAWCTCGTGCCAGC	LX
+pcr_primer_reverse	CATAGTGGGGTATCTAATCCYAGTTTG	LX
+pcr_primer_name_forward	MiFish-U/E-F (modified)	LX
+pcr_primer_name_reverse	MiFish-U/E-R (modified)	LX
+pcr_primer_reference_forward	https://doi.org/10.1098/rsos.150088	LX
+pcr_primer_reference_reverse	https://doi.org/10.1098/rsos.150088	LX
+annealingTemp	55	LX
+targetTaxonomicAssay	Fish and sharks 12S	LX
+pcr_primer_forward	TTCCCTCAGTAACGGCGAGY	MC
+pcr_primer_reverse	CAACTTTCCCTCACGGTACTT	MC
+pcr_primer_name_forward	28S POR 100 FDG	MC
+pcr_primer_name_reverse	LSU 300RV	MC
+pcr_primer_reference_forward	10.22541/au.172529899.94609833/v1	MC
+pcr_primer_reference_reverse	https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0024344	MC
+annealingTemp	52	MC
+targetTaxonomicAssay	Marine sponge 28S	MC
+assay_comment	Wilderlab: read in a single direction, trimmed at 180 bp	MC
+pcr_primer_forward	CGTGAAACCGYTRRAAGGG	MA
+pcr_primer_reverse	TTGGTCCGTGTTTCAAGACG	MA
+pcr_primer_name_forward	Anth-28S-eDNA-F	MA
+pcr_primer_name_reverse	Anth-28S-eDNA-R	MA
+pcr_primer_reference_forward	https://doi.org/10.7717/peerj.18607	MA
+pcr_primer_reference_reverse	https://doi.org/10.7717/peerj.18607	MA
+annealingTemp	52	MA
+targetTaxonomicAssay	Antipatharia and Octocorallia	MA
+assay_comment	Wilderlab: read in a single direction, trimmed at 180 bp	MA
+pcr_primer_forward	ACYGGRTGRACAGTNTAYCCC	XT
+pcr_primer_reverse	CAGCAGTRAYTAGYACRGCTC	XT
+pcr_primer_name_forward	XTF	XT
+pcr_primer_name_reverse	XTR	XT
+pcr_primer_reference_forward	Wilderlab in house	XT
+pcr_primer_reference_reverse	Wilderlab in house	XT
+annealingTemp	55	XT
+targetTaxonomicAssay	Oncorhynchus salmonids COI	XT
+pcr_primer_forward	GGACGATAAGACCCTATAAA	HE
+pcr_primer_reverse	ACGCTGTTATCCCTAAAGT	HE
+pcr_primer_name_forward	MiDeca-F	HE
+pcr_primer_name_reverse	MiDeca-R	HE
+pcr_primer_reference_forward	https://mbmg.pensoft.net/article/33835/	HE
+pcr_primer_reference_reverse	https://mbmg.pensoft.net/article/33835/	HE
+annealingTemp	55	HE
+targetTaxonomicAssay	Crustaceans 16S	HE
+pcr_primer_forward	AGACRAAAAGACCCCGCGGA	ZU
+pcr_primer_reverse	AAGCCAACATCGAGGTCGCAAAC	ZU
+pcr_primer_name_forward	UnioMeta-Fa (modified)	ZU
+pcr_primer_name_reverse	UnioMeta-R	ZU
+pcr_primer_reference_forward	https://onlinelibrary.wiley.com/doi/full/10.1002/edn3.239	ZU
+pcr_primer_reference_reverse	https://onlinelibrary.wiley.com/doi/full/10.1002/edn3.239	ZU
+annealingTemp	58	ZU
+targetTaxonomicAssay	Unionid mussels 16S	ZU

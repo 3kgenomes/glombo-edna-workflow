@@ -1,0 +1,51 @@
+v0.10.1 (2026-12-05)
+- Demo app: the map is now a plain position chart drawn in the page (grid, scale bar, sample points). The public map
+  tile server refused the page, and the app no longer fetches anything from the internet.
+v0.10 (2026-12-04)
+- Demo front end (app/edna_app.py, app/demo_data.sql): voyage status, samples and map, barcode scanning, manual entry of
+  samples and controls, results and publication status, exports for the pipeline. Standard Python and psql only.
+v0.9 (2026-12-04)
+- NCBI tables checked in a draft submission in the NCBI Submission Portal: the BioSample and SRA tables are both accepted
+  (with a real BioProject or none, and dates in the past).
+- The lab job's MethodsLink now fills nucl_acid_amp for every assay (build_faire_workbook.py --lab-job; automatic in
+  Nextflow), so the NCBI library description carries the protocol reference.
+v0.8.2 (2026-12-04)
+- NCBI, found in a draft submission in the NCBI portal: the BioSample table passes. For the SRA table, FAIRe2NCBI now
+  gets a copy of the workbook whose projectMetadata columns are named after the assays (so gene and primers are found),
+  read files are linked to samples by sample_name when there are no BioSample accessions yet, and "of NA" is removed
+  from library titles.
+v0.8.1 (2026-12-04)
+- NCBI tables: FAIRe absent-value notes such as "not applicable: control sample" are shortened to NCBI's own
+  wording ("not applicable") in the BioSample and SRA tables; the table as FAIRe2NCBI wrote it is kept beside it.
+v0.8 (2026-12-04)
+- Hand-entered samples and field controls: standardise_samples.py --manual-samples (Nextflow column manual_samples),
+  carried through the FAIRe workbook, tracking table, Wilderlab submission sheet and database.
+  The mock now includes one hand-filtered field negative control.
+- Tracking table has a sample_type column; the database test removes an earlier mock load before it starts.
+v0.7 (2026-12-04)
+- Stage 8: PostgreSQL schema (db/schema.sql), loader (bin/db_load.py), private test server helper (db/start_test_db.sh)
+  and mock database test (tests/mock/run_mock_db.sh). Tested on PostgreSQL 16.
+v0.6 (2026-12-04)
+- Lab leg rebuilt around the Wilderlab kit/UID barcode (GLOMBO sends filters, not extracts).
+- Stage 1: filter map has a wilderlab_uid column (plan: filters.wilderlab_uids).
+- Stage 3b: make_wilderlab_submission.py writes the sample tracking table, an optional register of all voyages,
+  and fills Wilderlab's filter SampleSubmissionTemplate (no plates or wells any more).
+- Stage 4a: results are matched by UID through the tracking table (was: ClientSampleID). Wilderlab's own
+  controls are set aside. New wilderlab_archive_to_library.py reads the FASTQ archive into the library sheet.
+  Also reads the proposed GLOMBO report layout (sheets job/samples/full).
+- Nextflow: samplesheet columns sample_tracking (required for --entry full) and lab_archive (or library_sheet);
+  new process WILDERLAB_LIBRARY; --allow_other_uids.
+v0.5 (2026-12-04)
+- Stage 1: voyage plan (plan_voyage.py), assay registry for 27 Wilderlab assays.
+- Stage 3b: Wilderlab extract submission sheet (make_wilderlab_submission.py).
+- Mock tests now start from the voyage plan. NCBI: rule for a missing BioProject.
+v0.4.1 (2026-12-04)
+- Works with Nextflow 26.04 (strict syntax) as well as 24.10.
+- New OBIS readiness check on the Darwin Core output (7_darwin_core/OBIS_readiness_check.txt).
+v0.4 (2026-12-04)
+- Nextflow pipeline covers Stages 2-7 (--entry samples | faire | full); tested with Nextflow 24.10.4 on the mock data.
+- NCBI answer rules completed from a real FAIRe2NCBI run (BioSample and SRA tables).
+- WoRMS: live lookup confirmed; status "unassessed" is no longer flagged.
+- Mock script accepts a relative output folder and checks the FAIRE2DWC path.
+v0.3 (2026-12-03)
+- Upstream tools called from their own repositories; Stages 4-7; mock end-to-end test.

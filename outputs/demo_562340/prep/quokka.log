@@ -1,0 +1,117 @@
+>11-12-2026_00-00-00:  [3:INFO]         eMuS Controller
+>11-12-2026_00-00-00:  [3:INFO]         Version 1.083_R
+>11-12-2026_00-59-26:  [4:SAMPLING_DBG] F:  1       - Extract Single Sample Start
+>11-12-2026_00-59-26:  [4:SAMPLING_DBG]               DoInit: 0, Time(min): 30, Mode: Mission Sequenced
+>11-12-2026_00-59-26:  [3:INFO]               V:  1 - Flush Routine Start
+>11-12-2026_01-00-00:  [3:INFO]               V:  1 - Flush Routine End. Error: 0
+>11-12-2026_01-00-00:  [3:INFO]               F:  1 V:  1 - Filtration Routine Start
+>11-12-2026_01-00-00:  [4:SAMPLING_DBG]               Target Time(min): 30
+>11-12-2026_01-00-20:  [3:INFO]         Current Volume Measured: 46.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-00-40:  [3:INFO]         Current Volume Measured: 93.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-01-00:  [3:INFO]         Current Volume Measured: 140.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-01-20:  [3:INFO]         Current Volume Measured: 186.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-01-40:  [3:INFO]         Current Volume Measured: 233.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-02-00:  [3:INFO]         Current Volume Measured: 280.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-02-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.60 degC
+>11-12-2026_01-02-20:  [3:INFO]         Current Volume Measured: 326.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-02-40:  [3:INFO]         Current Volume Measured: 373.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-03-00:  [3:INFO]         Current Volume Measured: 420.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-03-20:  [3:INFO]         Current Volume Measured: 466.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-03-40:  [3:INFO]         Current Volume Measured: 513.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-04-00:  [3:INFO]         Current Volume Measured: 560.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-04-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.20 degC
+>11-12-2026_01-04-20:  [3:INFO]         Current Volume Measured: 606.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-04-40:  [3:INFO]         Current Volume Measured: 653.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-05-00:  [3:INFO]         Current Volume Measured: 700.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-05-20:  [3:INFO]         Current Volume Measured: 746.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-05-40:  [3:INFO]         Current Volume Measured: 793.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-06-00:  [3:INFO]         Current Volume Measured: 840.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-06-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.80 degC
+>11-12-2026_01-06-20:  [3:INFO]         Current Volume Measured: 886.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-06-40:  [3:INFO]         Current Volume Measured: 933.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-07-00:  [3:INFO]         Current Volume Measured: 980.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-07-20:  [3:INFO]         Current Volume Measured: 1026.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-07-40:  [3:INFO]         Current Volume Measured: 1073.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-08-00:  [3:INFO]         Current Volume Measured: 1120.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-08-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.40 degC
+>11-12-2026_01-08-20:  [3:INFO]         Current Volume Measured: 1166.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-08-40:  [3:INFO]         Current Volume Measured: 1213.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-09-00:  [3:INFO]         Current Volume Measured: 1260.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-09-20:  [3:INFO]         Current Volume Measured: 1306.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-09-40:  [3:INFO]         Current Volume Measured: 1353.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-10-00:  [3:INFO]         Current Volume Measured: 1400.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-10-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.00 degC
+>11-12-2026_01-10-20:  [3:INFO]         Current Volume Measured: 1446.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-10-40:  [3:INFO]         Current Volume Measured: 1493.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-11-00:  [3:INFO]         Current Volume Measured: 1540.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-11-20:  [3:INFO]         Current Volume Measured: 1586.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-11-40:  [3:INFO]         Current Volume Measured: 1633.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-12-00:  [3:INFO]         Current Volume Measured: 1680.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-12-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.60 degC
+>11-12-2026_01-12-20:  [3:INFO]         Current Volume Measured: 1726.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-12-40:  [3:INFO]         Current Volume Measured: 1773.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-13-00:  [3:INFO]         Current Volume Measured: 1820.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-13-20:  [3:INFO]         Current Volume Measured: 1866.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-13-40:  [3:INFO]         Current Volume Measured: 1913.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-14-00:  [3:INFO]         Current Volume Measured: 1960.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-14-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.20 degC
+>11-12-2026_01-14-20:  [3:INFO]         Current Volume Measured: 2006.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-14-40:  [3:INFO]         Current Volume Measured: 2053.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-15-00:  [3:INFO]         Current Volume Measured: 2100.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-15-20:  [3:INFO]         Current Volume Measured: 2146.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-15-40:  [3:INFO]         Current Volume Measured: 2193.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-16-00:  [3:INFO]         Current Volume Measured: 2240.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-16-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.80 degC
+>11-12-2026_01-16-20:  [3:INFO]         Current Volume Measured: 2286.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-16-40:  [3:INFO]         Current Volume Measured: 2333.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-17-00:  [3:INFO]         Current Volume Measured: 2380.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-17-20:  [3:INFO]         Current Volume Measured: 2426.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-17-40:  [3:INFO]         Current Volume Measured: 2473.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-18-00:  [3:INFO]         Current Volume Measured: 2520.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-18-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.40 degC
+>11-12-2026_01-18-20:  [3:INFO]         Current Volume Measured: 2566.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-18-40:  [3:INFO]         Current Volume Measured: 2613.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-19-00:  [3:INFO]         Current Volume Measured: 2660.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-19-20:  [3:INFO]         Current Volume Measured: 2706.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-19-40:  [3:INFO]         Current Volume Measured: 2753.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-20-00:  [3:INFO]         Current Volume Measured: 2800.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-20-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.00 degC
+>11-12-2026_01-20-20:  [3:INFO]         Current Volume Measured: 2846.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-20-40:  [3:INFO]         Current Volume Measured: 2893.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-21-00:  [3:INFO]         Current Volume Measured: 2940.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-21-20:  [3:INFO]         Current Volume Measured: 2986.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-21-40:  [3:INFO]         Current Volume Measured: 3033.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-22-00:  [3:INFO]         Current Volume Measured: 3080.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-22-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.60 degC
+>11-12-2026_01-22-20:  [3:INFO]         Current Volume Measured: 3126.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-22-40:  [3:INFO]         Current Volume Measured: 3173.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-23-00:  [3:INFO]         Current Volume Measured: 3220.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-23-20:  [3:INFO]         Current Volume Measured: 3266.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-23-40:  [3:INFO]         Current Volume Measured: 3313.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-24-00:  [3:INFO]         Current Volume Measured: 3360.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-24-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.20 degC
+>11-12-2026_01-24-20:  [3:INFO]         Current Volume Measured: 3406.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-24-40:  [3:INFO]         Current Volume Measured: 3453.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-25-00:  [3:INFO]         Current Volume Measured: 3500.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-25-20:  [3:INFO]         Current Volume Measured: 3546.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-25-40:  [3:INFO]         Current Volume Measured: 3593.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-26-00:  [3:INFO]         Current Volume Measured: 3640.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-26-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.80 degC
+>11-12-2026_01-26-20:  [3:INFO]         Current Volume Measured: 3686.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-26-40:  [3:INFO]         Current Volume Measured: 3733.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-27-00:  [3:INFO]         Current Volume Measured: 3780.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-27-20:  [3:INFO]         Current Volume Measured: 3826.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-27-40:  [3:INFO]         Current Volume Measured: 3873.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-28-00:  [3:INFO]         Current Volume Measured: 3920.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-28-00:  [3:INFO]         Inlet Fluid Pressure: 6.80 psi, 469.00 mbar, 15.40 degC
+>11-12-2026_01-28-20:  [3:INFO]         Current Volume Measured: 3966.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-28-40:  [3:INFO]         Current Volume Measured: 4013.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-29-00:  [3:INFO]         Current Volume Measured: 4060.00 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-29-20:  [3:INFO]         Current Volume Measured: 4106.67 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-29-40:  [3:INFO]         Current Volume Measured: 4153.33 ml, Average Flow Rate: 140.00 ml/min
+>11-12-2026_01-30-00:  [3:INFO]         Final Volume: 4200.00 ml
+>11-12-2026_01-30-00:  [4:SAMPLING_DBG] F:  1 V:  1 - Volume actually sampled: 4200mL
+>11-12-2026_01-30-00:  [3:INFO]               F:  1 V:  1 - Filtration Routine End. Error: 0
+>11-12-2026_01-30-00:  [3:INFO]         F:  1 V:  1 - Preservative Routine Start
+>11-12-2026_01-30-09:  [3:INFO]         F:  1 V:  1 - Preservative Routine End. Error: 0
+>11-12-2026_01-30-20:  [4:SAMPLING_DBG] F:  1       - Extract Single Sample End. Error: 0

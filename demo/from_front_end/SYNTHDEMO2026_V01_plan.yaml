@@ -1,0 +1,22 @@
+voyage_id: SYNTHDEMO2026_V01
+collected_from: RV Investigator voyage
+project:
+  project_name: "SYNTHETIC"
+  recordedBy: "Bere"
+  project_contact: newton684@hotmail.com
+  institution: "CSIRO"
+  license: CC BY 4.0
+planned_dates: [2026-12-11, 2026-12-17]
+sampler: Quokka autosampler
+assays: [WV, RV, CI, HD, UM, GD]
+filters:
+  count: 1
+  prefix: SAMPLE0001
+sample_defaults:
+  geo_loc_name: "Australia: Tasman Sea"
+  minimumDepthInMeters: 5
+  maximumDepthInMeters: 5
+laboratory: Wilderlab
+publication:
+  bioproject_accession: 
+  obis_au: yes

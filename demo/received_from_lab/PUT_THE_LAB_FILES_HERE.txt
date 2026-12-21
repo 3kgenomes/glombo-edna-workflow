@@ -1,0 +1,3 @@
+What the lab sends back goes in this folder: one results report (.xlsx) and one FASTQ archive (.zip).
+Step 4a reads them from here.
+For the demo, 'bash demo_only_pretend_lab_delivery.sh' puts a SYNTHETIC report and the archive here.

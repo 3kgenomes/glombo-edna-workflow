@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.1/eml.xsd" packageId="SYNTHDEMO2026_V01" system="http://gbif.org" scope="system" xml:lang="eng">
+  <dataset>
+    <alternateIdentifier>SYNTHDEMO2026_V01</alternateIdentifier>
+    <title xml:lang="eng">SYNTHETIC</title>
+    <creator>
+      <individualName>
+        <surName>Bere</surName>
+      </individualName>
+      <organizationName>CSIRO</organizationName>
+    </creator>
+    <metadataProvider>
+      <organizationName>CSIRO</organizationName>
+      <electronicMailAddress>newton684@hotmail.com</electronicMailAddress>
+    </metadataProvider>
+    <pubDate>2026-12-09</pubDate>
+    <language>eng</language>
+    <abstract>
+      <para>Environmental DNA (metabarcoding) dataset from the project 'SYNTHETIC', comprising 1 sample collected in Australia between 2026-12-11 and 2026-12-11. Assays: WV, RV, CI, HD, BU, UM, GD; target taxa: Vertebrates, Invertebrates, Crustaceans, Eukaryotes and bacteria, Bacteria, Coral. Metadata were recorded with the FAIR eDNA (FAIRe) checklist v1 and converted to Darwin Core.</para>
+    </abstract>
+    <keywordSet>
+      <keyword>environmental DNA</keyword>
+      <keyword>eDNA</keyword>
+      <keyword>Samplingevent</keyword>
+      <keyword>metabarcoding</keyword>
+      <keyword>16S rRNA (LSU mitochondria)</keyword>
+      <keyword>12S rRNA (SSU mitochondria)</keyword>
+      <keyword>COI</keyword>
+      <keyword>18S rRNA (SSU eukaryote)</keyword>
+      <keyword>16S rRNA (SSU prokaryote)</keyword>
+      <keyword>ITS</keyword>
+      <keywordThesaurus>n/a</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>CC BY 4.0</para>
+    </intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Australia: Tasman Sea</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>148.9</westBoundingCoordinate>
+          <eastBoundingCoordinate>148.9</eastBoundingCoordinate>
+          <northBoundingCoordinate>-38.5</northBoundingCoordinate>
+          <southBoundingCoordinate>-38.5</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <singleDateTime>
+          <calendarDate>2026-12-11</calendarDate>
+        </singleDateTime>
+      </temporalCoverage>
+      <taxonomicCoverage>
+        <generalTaxonomicCoverage>Target taxa of the assays: Vertebrates, Invertebrates, Crustaceans, Eukaryotes and bacteria, Bacteria, Coral</generalTaxonomicCoverage>
+        <taxonomicClassification>
+          <taxonRankName>kingdom</taxonRankName>
+          <taxonRankValue>Pseudomonadati</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>phylum</taxonRankName>
+          <taxonRankValue>Pseudomonadota</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>phylum</taxonRankName>
+          <taxonRankValue>Bacillariophyta</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>phylum</taxonRankName>
+          <taxonRankValue>Haptophyta</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>phylum</taxonRankName>
+          <taxonRankValue>Picozoa</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>class</taxonRankName>
+          <taxonRankValue>Dinophyceae</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>class</taxonRankName>
+          <taxonRankValue>Gammaproteobacteria</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>class</taxonRankName>
+          <taxonRankValue>Polychaeta</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>class</taxonRankName>
+          <taxonRankValue>Alphaproteobacteria</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>class</taxonRankName>
+          <taxonRankValue>Cryptophyceae</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>class</taxonRankName>
+          <taxonRankValue>Kinetoplastea</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>phylum</taxonRankName>
+          <taxonRankValue>Bacteroidota</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>class</taxonRankName>
+          <taxonRankValue>Clostridia</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>class</taxonRankName>
+          <taxonRankValue>Bacteroidia</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>class</taxonRankName>
+          <taxonRankValue>Deltaproteobacteria</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>phylum</taxonRankName>
+          <taxonRankValue>Porifera</taxonRankValue>
+        </taxonomicClassification>
+      </taxonomicCoverage>
+    </coverage>
+    <contact>
+      <organizationName>CSIRO</organizationName>
+      <electronicMailAddress>newton684@hotmail.com</electronicMailAddress>
+    </contact>
+    <methods>
+      <methodStep>
+        <description>
+          <para>Sample collection. env_broad_scale: marine biome [ENVO:00000447]; env_local_scale: sea surface layer [ENVO:01001581]; env_medium: sea water [ENVO:00002149]; samp_collect_device: Quokka (eDNA autosampler); samp_size: 4200 mL</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Sample storage. samp_store_temp: -80; samp_store_sol: other: CTAB buffer</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Sample preparation. size_frac: 0.45; filter_material: polyethersulfone</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>PCR. targetTaxonomicAssay [WV]: Vertebrates; targetTaxonomicAssay [RV]: Vertebrates; targetTaxonomicAssay [CI]: Invertebrates; targetTaxonomicAssay [HD]: Crustaceans; targetTaxonomicAssay [BU]: Eukaryotes and bacteria; targetTaxonomicAssay [UM]: Bacteria; targetTaxonomicAssay [GD]: Coral; target_gene [WV]: 16S rRNA (LSU mitochondria); target_gene [RV]: 12S rRNA (SSU mitochondria); target_gene [CI]: COI; target_gene [HD]: 16S rRNA (LSU mitochondria); target_gene [BU]: 18S rRNA (SSU eukaryote); target_gene [UM]: 16S rRNA (SSU prokaryote); target_gene [GD]: ITS; target_subfragment [BU]: V9; target_subfragment [UM]: V5; target_subfragment [GD]: ITS2; pcr_primer_forward [WV]: GACGAGAAGACCCTWTGGAGC; pcr_primer_forward [RV]: TTAGATACCCCACTATGC; pcr_primer_forward [CI]: DACWGGWTGAACWGTWTAYCCHCC; pcr_primer_forward [HD]: GGACGATAAGACCCTATAAA; pcr_primer_forward [BU]: TTGTACACACCGCCC; pcr_primer_forward [UM]: GGATTAGATACCCTGGTA; pcr_primer_forward [GD]: GARTCTTTGAACGCAAATGGC; pcr_primer_reverse [WV]: CCRYGGTCGCCCCAAC; pcr_primer_reverse [RV]: TAGAACAGGCTCCTCTAG; pcr_primer_reverse [CI]: GTTGTAATAAAATTAAYDGCYCCTARAATDGA; pcr_primer_reverse [HD]: ACGCTGTTATCCCTAAAGT; pcr_primer_reverse [BU]: CCTTCYGCAGGTTCACCTAC; pcr_primer_reverse [UM]: CCGTCAATTCMTTTRAGTTT; pcr_primer_reverse [GD]: TCGCCGTTACTGAGGGAATC; pcr_primer_name_forward [WV]: 16S_FishSyn_Short forward; pcr_primer_name_forward [RV]: 12S-V5-F; pcr_primer_name_forward [CI]: mlCOIintF (modified); pcr_primer_name_forward [HD]: MiDeca-F; pcr_primer_name_forward [BU]: 1389F; pcr_primer_name_forward [UM]: U785F; pcr_primer_name_forward [GD]: SCLER5.8SForw; pcr_primer_name_reverse [WV]: 16S_FishSyn_Short reverse; pcr_primer_name_reverse [RV]: 12S-V5-R; pcr_primer_name_reverse [CI]: CIR; pcr_primer_name_reverse [HD]: MiDeca-R; pcr_primer_name_reverse [BU]: 1510R; pcr_primer_name_reverse [UM]: U907R; pcr_primer_name_reverse [GD]: Acro874_Rev; pcr_primer_reference_forward [WV]: https://doi.org/10.1002/edn3.93; pcr_primer_reference_forward [RV]: https://doi.org/10.1093/nar/gkr732; pcr_primer_reference_forward [CI]: https://frontiersinzoology.biomedcentral.com/articles/10.1186/1742-9994-10-34; pcr_primer_reference_forward [HD]: https://mbmg.pensoft.net/article/33835/; pcr_primer_reference_forward [BU]: 10.1371/journal.pone.0006372; pcr_primer_reference_forward [UM]: doi:10.1128/JCM.00670-06; pcr_primer_reference_forward [GD]: https://link.springer.com/article/10.1007/s00338-018-01762-9; pcr_primer_reference_reverse [WV]: https://doi.org/10.1002/edn3.93; pcr_primer_reference_reverse [RV]: https://doi.org/10.1093/nar/gkr732; pcr_primer_reference_reverse [CI]: https://peerj.com/articles/16963/; pcr_primer_reference_reverse [HD]: https://mbmg.pensoft.net/article/33835/; pcr_primer_reference_reverse [BU]: 10.1371/journal.pone.0006372; pcr_primer_reference_reverse [UM]: doi: 10.1073/pnas.82.20.6955; pcr_primer_reference_reverse [GD]: https://link.springer.com/article/10.1007/s00338-019-01875-9; nucl_acid_amp [WV]: https://doi.org/10.5281/zenodo.21288920; nucl_acid_amp [RV]: https://doi.org/10.5281/zenodo.21288920; nucl_acid_amp [CI]: https://doi.org/10.5281/zenodo.21288920; nucl_acid_amp [HD]: https://doi.org/10.5281/zenodo.21288920; nucl_acid_amp [BU]: https://doi.org/10.5281/zenodo.21288920; nucl_acid_amp [UM]: https://doi.org/10.5281/zenodo.21288920; nucl_acid_amp [GD]: https://doi.org/10.5281/zenodo.21288920; pcr_cond [WV]: initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72_0.25;38; pcr_cond [RV]: initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72_0.25;38; pcr_cond [CI]: initial denaturation:95_3;denaturation:95_0.083;annealing:45_0.167;elongation:72_0.25;38; pcr_cond [HD]: initial denaturation:95_3;denaturation:95_0.083;annealing:55_0.167;elongation:72_0.25;38; pcr_cond [BU]: initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38; pcr_cond [UM]: initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38; pcr_cond [GD]: initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38; annealingTemp [WV]: 58; annealingTemp [RV]: 58; annealingTemp [CI]: 45; annealingTemp [HD]: 55; annealingTemp [BU]: 52; annealingTemp [UM]: 52; annealingTemp [GD]: 52</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Library preparation sequencing. platform: ILLUMINA; instrument: Illumina NextSeq 1000 [OBI_0003606]; checksum_method: MD5</para>
+        </description>
+      </methodStep>
+      <sampling>
+        <studyExtent>
+          <description>
+            <para>1 eDNA sample(s) from Australia: Tasman Sea, 2026-12-11 to 2026-12-11.</para>
+          </description>
+        </studyExtent>
+        <samplingDescription>
+          <para>env_broad_scale: marine biome [ENVO:00000447]; env_local_scale: sea surface layer [ENVO:01001581]; env_medium: sea water [ENVO:00002149]; samp_collect_device: Quokka (eDNA autosampler); samp_size: 4200 mL</para>
+        </samplingDescription>
+      </sampling>
+      <qualityControl>
+        <description>
+          <para>neg_cont_0_1: 0; pos_cont_0_1: 0</para>
+        </description>
+      </qualityControl>
+    </methods>
+    <project id="SYNTHDEMO2026_V01">
+      <title>SYNTHETIC</title>
+      <personnel>
+        <individualName>
+          <surName>Bere</surName>
+        </individualName>
+        <organizationName>CSIRO</organizationName>
+        <role>pointOfContact</role>
+      </personnel>
+    </project>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <gbif>
+        <dateStamp>2026-12-09T17:31:59</dateStamp>
+        <hierarchyLevel>dataset</hierarchyLevel>
+      </gbif>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

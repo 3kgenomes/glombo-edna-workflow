@@ -1,0 +1,184 @@
+constants:
+  reads_unit: DNA sequence reads
+  unassigned_name: Incertae sedis
+event:
+  eventDate: eventDate
+  verbatimEventDate: verbatimEventDate
+  eventTime: verbatimEventTime
+  samplingProtocol:
+  - samp_collect_method
+  - samp_collect_device
+  sampleSizeValue: samp_size
+  sampleSizeUnit: samp_size_unit
+  decimalLatitude: decimalLatitude
+  decimalLongitude: decimalLongitude
+  verbatimLatitude: verbatimLatitude
+  verbatimLongitude: verbatimLongitude
+  verbatimCoordinateSystem: verbatimCoordinateSystem
+  verbatimSRS: verbatimSRS
+  minimumDepthInMeters: minimumDepthInMeters
+  maximumDepthInMeters: maximumDepthInMeters
+  habitat: env_local_scale
+  institutionID: institutionID
+  institutionCode: institution
+  datasetName: project_name
+  license: license
+  rightsHolder: rightsHolder
+  accessRights: accessRights
+  bibliographicCitation: bibliographicCitation
+  informationWithheld: informationWithheld
+  dataGeneralizations: dataGeneralizations
+  modified: mod_date
+  coordinateUncertaintyInMeters: coordinateUncertaintyInMeters
+  footprintWKT: footprintWKT
+  georeferenceRemarks: georeferenceRemarks
+occurrence_taxa:
+  scientificName: scientificName
+  scientificNameAuthorship: scientificNameAuthorship
+  kingdom: kingdom
+  phylum: phylum
+  class: class
+  order: order
+  family: family
+  genus: genus
+  specificEpithet: specificEpithet
+  taxonRank: taxonRank
+  taxonID: taxonID
+  nameAccordingTo: taxonID_db
+  verbatimIdentification: verbatimIdentification
+  identificationRemarks: identificationRemarks
+  scientificNameID: scientificNameID
+dna:
+  samp_name: samp_name
+  project_name: project_name
+  env_broad_scale: env_broad_scale
+  env_local_scale: env_local_scale
+  env_medium: env_medium
+  samp_collec_device: samp_collect_device
+  samp_collec_method: samp_collect_method
+  samp_vol_we_dna_ext:
+  - samp_vol_we_dna_ext
+  - samp_vol_we_dna_ext_unit
+  lib_screen: lib_screen
+  pcr_analysis_software: pcr_analysis_software
+  samp_mat_process: samp_mat_process
+  size_frac: size_frac
+  nucl_acid_ext: nucl_acid_ext
+  concentration: concentration
+  concentrationUnit: concentration_unit
+  methodDeterminationConcentrationAndRatios: concentration_method
+  ratioOfAbsorbance260_280: ratioOfAbsorbance260_280
+  pcr_primer_name_forward: pcr_primer_name_forward
+  pcr_primer_name_reverse: pcr_primer_name_reverse
+  pcr_primer_forward: pcr_primer_forward
+  pcr_primer_reverse: pcr_primer_reverse
+  target_gene: target_gene
+  target_subfragment: target_subfragment
+  ampliconSize: ampliconSize
+  amplificationReactionVolume: amplificationReactionVolume
+  nucl_acid_amp: nucl_acid_amp
+  pcr_cond: pcr_cond
+  annealingTemp: annealingTemp
+  probeReporter: probeReporter
+  probeQuencher: probeQuencher
+  thresholdQuantificationCycle: thresholdQuantificationCycle
+  baselineValue: baselineValue
+  automaticThresholdQuantificationCycle: automaticThresholdQuantificationCycle
+  automaticBaselineValue: automaticBaselineValue
+  pcr_primer_lod: pcr_assay_lod
+  pcr_primer_loq: pcr_assay_loq
+  lib_layout: lib_layout
+  sop: sop_bioinformatics
+  otu_class_appr:
+  - otu_clust_tool
+  - otu_clust_cutoff
+  otu_seq_comp_appr: otu_seq_comp_appr
+  otu_db: otu_db
+  tax_class: tax_class_other
+  chimera_check: chimera_check_method
+emof:
+  exclude_sample_terms:
+  - assay_name
+  - biological_rep_relation
+  - decimalLatitude
+  - decimalLongitude
+  - detected_notDetected
+  - env_broad_scale
+  - env_local_scale
+  - env_medium
+  - eventDate
+  - geo_loc_name
+  - materialSampleID
+  - maximumDepthInMeters
+  - minimumDepthInMeters
+  - neg_cont_type
+  - pos_cont_type
+  - rel_cont_id
+  - samp_category
+  - samp_collect_method
+  - samp_name
+  - sample_composed_of
+  - sample_derived_from
+  - verbatimCoordinateSystem
+  - verbatimEventDate
+  - verbatimEventTime
+  - verbatimLatitude
+  - verbatimLongitude
+  - verbatimSRS
+  - coordinateUncertaintyInMeters
+  - footprintWKT
+  - georeferenceRemarks
+  exclude_run_columns:
+  - assay_name
+  - associatedSequences
+  - lib_id
+  - samp_name
+  - seq_run_id
+  exclude_project_terms:
+  - project_id
+  - project_contact
+  - recordedBy
+  - recordedByID
+  - assay_name
+  - targetTaxonomicAssay
+  - detection_criteria
+  - platform
+  - instrument
+  - pcr_primer_reference_forward
+  - pcr_primer_reference_reverse
+  - pcr_assay_lod_unit
+  - pcr_assay_loq_unit
+  - samp_size
+  - samp_size_unit
+  standard_curve_terms:
+  - efficiency
+  - r2
+  - slope
+  - intercept
+  default_units:
+    size_frac: µm
+    size_frac_low: µm
+    filter_diameter: mm
+    filter_surface_area: mm2
+    temp: degree Celsius
+    salinity: psu
+    tot_depth_water_col: m
+    elev: m
+    alt: m
+    chlorophyll: mg/m3
+    light_intensity: lux
+    suspend_part_matter: mg/L
+    turbidity: ntu
+    water_current: m/s
+    solar_irradiance: W/m2
+    wind_direction: ''
+    wind_speed: m/s
+    eventDurationValue: minutes
+    stationed_sample_dur: ISO 8601 duration
+    samp_store_dur: ISO 8601 duration
+    prepped_samp_store_dur: ISO 8601 duration
+    samp_store_temp: degree Celsius
+    prepped_samp_store_temp: degree Celsius
+    precip_temp_prep: degree Celsius
+    precip_force_prep: x g
+    precip_time_prep: minutes

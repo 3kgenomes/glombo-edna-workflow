@@ -1,0 +1,34 @@
+# Answers to the questions the original FAIRe2NCBI asks, matched on the question text (regular expressions).
+# First matching rule wins. A question with no rule stops the run. Review for your project before a real submission.
+rules:
+  - {match: "use a config file from a previous run", answer: "N"}
+  - {match: "already exists\\. (Do you want to overwrite it|Overwrite)\\?", answer: "y"}
+  # ---- BioSample ----
+  # no BioProject yet: leave blank (one can be created during submission); pass --bioproject when you have it
+  - {match: "No bioproject_accession provided.*enter values manually", answer: "N"}
+  - {match: "Column '\\*organism' is empty", answer: "marine metagenome"}
+  - {match: "Column '\\*.+' is empty", answer: "not collected"}
+  - {match: "use the default parameters from the script", answer: "Y"}
+  - {match: "Use preferred unit '.+' for .+\\? \\[Y/n\\]", answer: "Y"}
+  - {match: "Enter unit for (minimumDepthInMeters|maximumDepthInMeters|tot_depth_water_col|depth)", answer: "m"}
+  - {match: "Enter unit for (temp|samp_store_temp)", answer: "degree Celsius"}
+  - {match: "Enter unit for salinity", answer: "psu"}
+  - {match: "Enter unit for size_frac", answer: "micrometer"}
+  - {match: "Enter unit for samp_size", answer: "mL"}
+  - {match: "Enter unit for .+ \\(or press Enter to skip\\)", answer: "not applicable"}
+  - {match: "add values in the sample_title column", answer: "n"}
+  - {match: "add ALL of these columns to BioSampleMetadata", answer: "Y"}
+  - {match: "add a column from FAIReMetadata to help resolve duplicates", answer: "N"}
+  # all samples, or only those with no accession yet (blank_only = top up a partly submitted voyage)
+  - {match: "\\[all/blank_only\\]", answer: "all"}
+  # ---- SRA ----
+  - {match: "\\[all/specific\\]", answer: "all"}
+  - {match: "\\[DEFAULT/Other\\]|\\[default/Other\\]", answer: "DEFAULT"}
+  - {match: "Which one do you want to use\\? \\[Assay/Project\\]", answer: "Assay"}
+  - {match: "No instrument model value found .* add a value manually", answer: "N"}
+  # FAIRe instrument names -> SRA instrument names (only where they differ)
+  - {match: "Enter instrument_model value .* keep 'Illumina NextSeq 1000", answer: "NextSeq 1000"}
+  - {match: "Enter instrument_model value .* keep 'Illumina NextSeq 2000", answer: "NextSeq 2000"}
+  - {match: "Enter instrument_model value .* keep 'Illumina NextSeq 550", answer: "NextSeq 550"}
+  - {match: "Enter instrument_model value .* keep 'Illumina NextSeq 500", answer: "NextSeq 500"}
+  - {match: "Enter platform value .* keep '[^']*[Ii]llumina", answer: "ILLUMINA"}

@@ -1,0 +1,11 @@
+term	value
+samp_category	sample
+geo_loc_name	Australia: Great Australian Bight
+env_broad_scale	marine biome [ENVO:00000447]
+env_local_scale	sea surface layer [ENVO:01001581]
+env_medium	sea water [ENVO:00002149]
+samp_store_temp	-80
+samp_store_sol	other: CTAB buffer
+size_frac	0.45
+filter_material	polyethersulfone
+filter_name	Sylphium: eDNA Dual Filter Capsule

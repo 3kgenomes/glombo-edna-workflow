@@ -1,0 +1,91 @@
+term	value	assay
+project_name	SYNTHETIC	
+recordedBy	Bere	
+project_contact	newton684@hotmail.com	
+institution	CSIRO	
+license	CC BY 4.0	
+checksum_method	MD5	
+platform	ILLUMINA	
+instrument	Illumina NextSeq 1000 [OBI_0003606]	
+neg_cont_0_1	0	
+pos_cont_0_1	0	
+targetTaxonomicAssay	Vertebrates	WV
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72_0.25;38	WV
+annealingTemp	58	WV
+target_gene	16S rRNA (LSU mitochondria)	WV
+pcr_primer_forward	GACGAGAAGACCCTWTGGAGC	WV
+pcr_primer_reverse	CCRYGGTCGCCCCAAC	WV
+pcr_primer_name_forward	16S_FishSyn_Short forward	WV
+pcr_primer_name_reverse	16S_FishSyn_Short reverse	WV
+pcr_primer_reference_forward	https://doi.org/10.1002/edn3.93	WV
+pcr_primer_reference_reverse	https://doi.org/10.1002/edn3.93	WV
+targetTaxonomicAssay	Vertebrates	RV
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72_0.25;38	RV
+annealingTemp	58	RV
+target_gene	12S rRNA (SSU mitochondria)	RV
+pcr_primer_forward	TTAGATACCCCACTATGC	RV
+pcr_primer_reverse	TAGAACAGGCTCCTCTAG	RV
+pcr_primer_name_forward	12S-V5-F	RV
+pcr_primer_name_reverse	12S-V5-R	RV
+pcr_primer_reference_forward	https://doi.org/10.1093/nar/gkr732	RV
+pcr_primer_reference_reverse	https://doi.org/10.1093/nar/gkr732	RV
+targetTaxonomicAssay	Invertebrates	CI
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:45_0.167;elongation:72_0.25;38	CI
+annealingTemp	45	CI
+target_gene	COI	CI
+pcr_primer_forward	DACWGGWTGAACWGTWTAYCCHCC	CI
+pcr_primer_reverse	GTTGTAATAAAATTAAYDGCYCCTARAATDGA	CI
+pcr_primer_name_forward	mlCOIintF (modified)	CI
+pcr_primer_name_reverse	CIR	CI
+pcr_primer_reference_forward	https://frontiersinzoology.biomedcentral.com/articles/10.1186/1742-9994-10-34	CI
+pcr_primer_reference_reverse	https://peerj.com/articles/16963/	CI
+targetTaxonomicAssay	Crustaceans	HD
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:55_0.167;elongation:72_0.25;38	HD
+annealingTemp	55	HD
+target_gene	16S rRNA (LSU mitochondria)	HD
+pcr_primer_forward	GGACGATAAGACCCTATAAA	HD
+pcr_primer_reverse	ACGCTGTTATCCCTAAAGT	HD
+pcr_primer_name_forward	MiDeca-F	HD
+pcr_primer_name_reverse	MiDeca-R	HD
+pcr_primer_reference_forward	https://mbmg.pensoft.net/article/33835/	HD
+pcr_primer_reference_reverse	https://mbmg.pensoft.net/article/33835/	HD
+targetTaxonomicAssay	Eukaryotes and bacteria	BU
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38	BU
+annealingTemp	52	BU
+target_gene	18S rRNA (SSU eukaryote)	BU
+target_subfragment	V9	BU
+pcr_primer_forward	TTGTACACACCGCCC	BU
+pcr_primer_reverse	CCTTCYGCAGGTTCACCTAC	BU
+pcr_primer_name_forward	1389F	BU
+pcr_primer_name_reverse	1510R	BU
+pcr_primer_reference_forward	10.1371/journal.pone.0006372	BU
+pcr_primer_reference_reverse	10.1371/journal.pone.0006372	BU
+targetTaxonomicAssay	Bacteria	UM
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38	UM
+annealingTemp	52	UM
+target_gene	16S rRNA (SSU prokaryote)	UM
+target_subfragment	V5	UM
+pcr_primer_forward	GGATTAGATACCCTGGTA	UM
+pcr_primer_reverse	CCGTCAATTCMTTTRAGTTT	UM
+pcr_primer_name_forward	U785F	UM
+pcr_primer_name_reverse	U907R	UM
+pcr_primer_reference_forward	doi:10.1128/JCM.00670-06	UM
+pcr_primer_reference_reverse	doi: 10.1073/pnas.82.20.6955	UM
+targetTaxonomicAssay	Coral	GD
+pcr_cond	initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72_0.25;38	GD
+annealingTemp	52	GD
+target_gene	ITS	GD
+target_subfragment	ITS2	GD
+pcr_primer_forward	GARTCTTTGAACGCAAATGGC	GD
+pcr_primer_reverse	TCGCCGTTACTGAGGGAATC	GD
+pcr_primer_name_forward	SCLER5.8SForw	GD
+pcr_primer_name_reverse	Acro874_Rev	GD
+pcr_primer_reference_forward	https://link.springer.com/article/10.1007/s00338-018-01762-9	GD
+pcr_primer_reference_reverse	https://link.springer.com/article/10.1007/s00338-019-01875-9	GD
+nucl_acid_amp	https://doi.org/10.5281/zenodo.21288920	WV
+nucl_acid_amp	https://doi.org/10.5281/zenodo.21288920	RV
+nucl_acid_amp	https://doi.org/10.5281/zenodo.21288920	CI
+nucl_acid_amp	https://doi.org/10.5281/zenodo.21288920	HD
+nucl_acid_amp	https://doi.org/10.5281/zenodo.21288920	BU
+nucl_acid_amp	https://doi.org/10.5281/zenodo.21288920	UM
+nucl_acid_amp	https://doi.org/10.5281/zenodo.21288920	GD

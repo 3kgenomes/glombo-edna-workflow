@@ -1,0 +1,7 @@
+Do you want to use a config file from a previous run? [y/N]:  ->  N
+Column '*organism' is empty. Do you want to fill it with 'not collected', 'not applicable', or 'missing'? (Or enter any other value, or leave blank to skip):  ->  marine metagenome
+Use preferred unit 'meter' for maximumDepthInMeters? [Y/n]:  ->  Y
+Use preferred unit 'degree Celsius' for samp_store_temp? [Y/n]:  ->  Y
+Use preferred unit 'micrometer' for size_frac? [Y/n]:  ->  Y
+Do you want to add values in the sample_title column? [y/N]:  ->  n
+Do you want to add ALL of these columns to BioSampleMetadata? [Y/n]:  ->  Y

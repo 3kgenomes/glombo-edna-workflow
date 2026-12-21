@@ -1,0 +1,109 @@
+taxonID	scientificName	taxonRank	AphiaID	scientificNameID	worms_name	status	valid_AphiaID	valid_name	isMarine	match_method	flag
+1		no rank								none	unidentified_sequence
+6040	Porifera	phylum	558.0	urn:lsid:marinespecies.org:taxname:558	Porifera	accepted	558.0	Porifera	1.0	ncbi_id	
+6049	Haplosclerida	order	131598.0	urn:lsid:marinespecies.org:taxname:131598	Haplosclerida	accepted	131598.0	Haplosclerida	1.0	ncbi_id	
+9612	Canis lupus	species	1506689.0	urn:lsid:marinespecies.org:taxname:1506689	Canis lupus	accepted	1506689.0	Canis lupus		ncbi_id	
+9031	Gallus gallus	species	1463738.0	urn:lsid:marinespecies.org:taxname:1463738	Gallus gallus	accepted	1463738.0	Gallus gallus	0.0	ncbi_id	not_marine
+8830	Anatidae	family	136973.0	urn:lsid:marinespecies.org:taxname:136973	Anatidae	accepted	136973.0	Anatidae	1.0	ncbi_id	
+10000147	Rattus rattus or tanezumi	species								none	no_worms_match
+265543	Minutocellus polymorphus	species	464448.0	urn:lsid:marinespecies.org:taxname:464448	Bellerochea polymorpha	unassessed	464448.0	Bellerochea polymorpha	1.0	ncbi_id	
+77931	Teleaulax amphioxeia	species	106306.0	urn:lsid:marinespecies.org:taxname:106306	Teleaulax amphioxeia	accepted	106306.0	Teleaulax amphioxeia	1.0	ncbi_id	
+2852	Cylindrotheca	genus	149003.0	urn:lsid:marinespecies.org:taxname:149003	Cylindrotheca	accepted	149003.0	Cylindrotheca	1.0	ncbi_id	
+33213	Bilateria	other: clade								none	ambiguous_name_3_matches
+216823	Skeletonema menzelii	species	376361.0	urn:lsid:marinespecies.org:taxname:376361	Skeletonema menzelii	unassessed	376361.0	Skeletonema menzelii	1.0	ncbi_id	
+3424884	Stromboidea sp.	species	14770.0	urn:lsid:marinespecies.org:taxname:14770	Stromboidea	accepted	14770.0	Stromboidea	1.0	name:exact	
+35127	Thalassiosira	genus	148912.0	urn:lsid:marinespecies.org:taxname:148912	Thalassiosira	accepted	148912.0	Thalassiosira	1.0	ncbi_id	
+60594	Gyrodinium	genus	109476.0	urn:lsid:marinespecies.org:taxname:109476	Gyrodinium	accepted	109476.0	Gyrodinium	1.0	ncbi_id	
+2854170	Roseobacteraceae	family								none	no_worms_match
+49237	Chaetoceros	genus	148985.0	urn:lsid:marinespecies.org:taxname:148985	Chaetoceros	accepted	148985.0	Chaetoceros	1.0	ncbi_id	
+265542	Minutocellus	genus	450619.0	urn:lsid:marinespecies.org:taxname:450619	Minutocellus	accepted	450619.0	Minutocellus	1.0	ncbi_id	
+2864	Dinophyceae	class	146203.0	urn:lsid:marinespecies.org:taxname:146203	Dinoflagellata	accepted	146203.0	Dinoflagellata	1.0	ncbi_id	
+3379134	Pseudomonadati	kingdom								none	no_worms_match
+38832	Micromonas	genus	134533.0	urn:lsid:marinespecies.org:taxname:134533	Micromonas	accepted	134533.0	Micromonas	1.0	ncbi_id	
+33852	Bacillariaceae	family	149002.0	urn:lsid:marinespecies.org:taxname:149002	Bacillariaceae	accepted	149002.0	Bacillariaceae	1.0	ncbi_id	
+7742	Vertebrata	other: clade								none	ambiguous_name_2_matches
+202746	Sulfurimonas	genus	393613.0	urn:lsid:marinespecies.org:taxname:393613	Sulfurimonas	accepted	393613.0	Sulfurimonas	1.0	ncbi_id	
+36882	Pyramimonas	genus	134529.0	urn:lsid:marinespecies.org:taxname:134529	Pyramimonas	accepted	134529.0	Pyramimonas	1.0	ncbi_id	
+50949	Navicula	genus								none	ambiguous_name_3_matches
+35140	Chrysochromulina	genus	115090.0	urn:lsid:marinespecies.org:taxname:115090	Chrysochromulina	accepted	115090.0	Chrysochromulina	1.0	ncbi_id	
+3701028	Altocrustacea	other: clade								none	no_worms_match
+13607	Mantoniella	genus	134532.0	urn:lsid:marinespecies.org:taxname:134532	Mantoniella	accepted	134532.0	Mantoniella	1.0	ncbi_id	
+1472647	Paragymnodinium	genus	707629.0	urn:lsid:marinespecies.org:taxname:707629	Paragymnodinium	accepted	707629.0	Paragymnodinium	1.0	ncbi_id	
+198251	Candidatus Pelagibacter	genus	573764.0	urn:lsid:marinespecies.org:taxname:573762	Pelagibacter	unaccepted	573762.0	Candidatus Pelagibacter		ncbi_id	status_unaccepted_use_573762
+70447	Ostreococcus	genus	345496.0	urn:lsid:marinespecies.org:taxname:345496	Ostreococcus	accepted	345496.0	Ostreococcus	1.0	ncbi_id	
+3015	Sargassum	genus	144132.0	urn:lsid:marinespecies.org:taxname:144132	Sargassum	accepted	144132.0	Sargassum	1.0	ncbi_id	
+1132512	Euduboscquella	genus	1369369.0	urn:lsid:marinespecies.org:taxname:1369369	Euduboscquella	accepted	1369369.0	Euduboscquella	1.0	ncbi_id	
+283646	Mesodinium	genus	179320.0	urn:lsid:marinespecies.org:taxname:179320	Mesodinium	accepted	179320.0	Mesodinium	1.0	ncbi_id	
+88551	Amoebophrya	genus	109448.0	urn:lsid:marinespecies.org:taxname:109448	Amoebophrya	accepted	109448.0	Amoebophrya	1.0	ncbi_id	
+1236	Gammaproteobacteria	class	393018.0	urn:lsid:marinespecies.org:taxname:393018	Gammaproteobacteria	accepted	393018.0	Gammaproteobacteria	1.0	ncbi_id	
+286130	Sulfuricurvum	genus	571310.0	urn:lsid:marinespecies.org:taxname:571310	Sulfuricurvum	accepted	571310.0	Sulfuricurvum		ncbi_id	
+1315712	Picomonas	genus								none	ambiguous_name_2_matches
+7724	Styela	genus	103543.0	urn:lsid:marinespecies.org:taxname:103543	Styela	accepted	103543.0	Styela	1.0	ncbi_id	
+6341	Polychaeta	class	883.0	urn:lsid:marinespecies.org:taxname:883	Polychaeta	accepted	883.0	Polychaeta	1.0	ncbi_id	
+1224	Pseudomonadota	phylum	178054.0	urn:lsid:marinespecies.org:taxname:178054	Proteobacteria	accepted	178054.0	Proteobacteria	1.0	ncbi_id	
+2836	Bacillariophyta	phylum	148898.0	urn:lsid:marinespecies.org:taxname:148898	Bacillariophyta	accepted	148898.0	Bacillariophyta	1.0	ncbi_id	
+2918	Heterocapsa	genus								none	ambiguous_name_2_matches
+2955	Gymnodinium	genus	109475.0	urn:lsid:marinespecies.org:taxname:109475	Gymnodinium	accepted	109475.0	Gymnodinium	1.0	ncbi_id	
+28211	Alphaproteobacteria	class	392750.0	urn:lsid:marinespecies.org:taxname:392750	Alphaproteobacteria	accepted	392750.0	Alphaproteobacteria	1.0	ncbi_id	
+91942	Hortaea	genus	1415567.0	urn:lsid:marinespecies.org:taxname:1415567	Hortaea	accepted	1415567.0	Hortaea	1.0	ncbi_id	
+3027	Cryptophyceae	class	17639.0	urn:lsid:marinespecies.org:taxname:17639	Cryptophyceae	accepted	17639.0	Cryptophyceae	1.0	ncbi_id	
+2830	Haptophyta	phylum	369190.0	urn:lsid:marinespecies.org:taxname:369190	Haptophyta	accepted	369190.0	Haptophyta	1.0	ncbi_id	
+261839	Protoperidinium	genus	109553.0	urn:lsid:marinespecies.org:taxname:109553	Protoperidinium	accepted	109553.0	Protoperidinium	1.0	ncbi_id	
+419944	Picozoa	phylum	730531.0	urn:lsid:marinespecies.org:taxname:730531	Picozoa	accepted	730531.0	Picozoa	1.0	ncbi_id	
+5653	Kinetoplastea	class	562565.0	urn:lsid:marinespecies.org:taxname:562565	Kinetoplastea	accepted	562565.0	Kinetoplastea	1.0	ncbi_id	
+2759	Eukaryota	domain								none	no_worms_match
+976	Bacteroidota	phylum	559844.0	urn:lsid:marinespecies.org:taxname:559844	Bacteroidetes	accepted	559844.0	Bacteroidetes	1.0	ncbi_id	
+641	Vibrionaceae	family	393079.0	urn:lsid:marinespecies.org:taxname:393079	Vibrionaceae	accepted	393079.0	Vibrionaceae	1.0	ncbi_id	
+48075	Marinobacterium	genus	570280.0	urn:lsid:marinespecies.org:taxname:570280	Marinobacterium	accepted	570280.0	Marinobacterium	1.0	ncbi_id	
+49546	Flavobacteriaceae	family	559995.0	urn:lsid:marinespecies.org:taxname:559995	Flavobacteriaceae	accepted	559995.0	Flavobacteriaceae	1.0	ncbi_id	
+204455	Rhodobacterales	order	393083.0	urn:lsid:marinespecies.org:taxname:393083	Rhodobacterales	accepted	393083.0	Rhodobacterales	1.0	ncbi_id	
+358023	Lutibacter	genus	563886.0	urn:lsid:marinespecies.org:taxname:563886	Lutibacter	accepted	563886.0	Lutibacter	1.0	ncbi_id	
+1525212	Bathycoccaceae	family	493889.0	urn:lsid:marinespecies.org:taxname:493889	Bathycoccaceae	accepted	493889.0	Bathycoccaceae	1.0	ncbi_id	
+290174	Aquimarina	genus	560002.0	urn:lsid:marinespecies.org:taxname:560002	Aquimarina	accepted	560002.0	Aquimarina	1.0	ncbi_id	
+72294	Campylobacteraceae	family	570217.0	urn:lsid:marinespecies.org:taxname:570217	Campylobacteraceae	accepted	570217.0	Campylobacteraceae	1.0	ncbi_id	
+213121	Desulfobulbaceae	family	570067.0	urn:lsid:marinespecies.org:taxname:570067	Desulfobulbaceae	accepted	570067.0	Desulfobulbaceae	1.0	ncbi_id	
+196079	Oceanobacter	genus	570585.0	urn:lsid:marinespecies.org:taxname:570585	Oceanobacter	accepted	570585.0	Oceanobacter	1.0	ncbi_id	
+72275	Alteromonadaceae	family	393035.0	urn:lsid:marinespecies.org:taxname:393035	Alteromonadaceae	accepted	393035.0	Alteromonadaceae	1.0	ncbi_id	
+226	Alteromonas	genus	393611.0	urn:lsid:marinespecies.org:taxname:393611	Alteromonas	accepted	393611.0	Alteromonas	1.0	ncbi_id	
+203492	Fusobacteriaceae	family	565449.0	urn:lsid:marinespecies.org:taxname:565449	Fusobacteriaceae	accepted	565449.0	Fusobacteriaceae	1.0	ncbi_id	
+265570	Sulfurovum	genus	393925.0	urn:lsid:marinespecies.org:taxname:393925	Sulfurovum	accepted	393925.0	Sulfurovum	1.0	ncbi_id	
+335929	Erythrobacteraceae	family	568242.0	urn:lsid:marinespecies.org:taxname:568242	Erythrobacteraceae	accepted	568242.0	Erythrobacteraceae	1.0	ncbi_id	
+213421	Desulfuromonadaceae	family	570104.0	urn:lsid:marinespecies.org:taxname:570104	Desulfuromonadaceae	accepted	570104.0	Desulfuromonadaceae	1.0	ncbi_id	
+91347	Enterobacterales	order	414706.0	urn:lsid:marinespecies.org:taxname:414706	Enterobacterales	accepted	414706.0	Enterobacterales	1.0	ncbi_id	
+1706375	Spongiibacteraceae	family								none	no_worms_match
+135619	Oceanospirillales	order	393021.0	urn:lsid:marinespecies.org:taxname:393021	Oceanospirillales	accepted	393021.0	Oceanospirillales	1.0	ncbi_id	
+469	Acinetobacter	genus	570612.0	urn:lsid:marinespecies.org:taxname:570612	Acinetobacter	accepted	570612.0	Acinetobacter	1.0	ncbi_id	
+213119	Desulfobacteraceae	family	393982.0	urn:lsid:marinespecies.org:taxname:393982	Desulfobacteraceae	accepted	393982.0	Desulfobacteraceae	1.0	ncbi_id	
+33986	Exiguobacterium	genus	393993.0	urn:lsid:marinespecies.org:taxname:393993	Exiguobacterium	accepted	393993.0	Exiguobacterium	1.0	ncbi_id	
+1853230	Crocinitomicaceae	family								none	no_worms_match
+137	Spirochaetaceae	family	566341.0	urn:lsid:marinespecies.org:taxname:566341	Spirochaetaceae	accepted	566341.0	Spirochaetaceae	1.0	ncbi_id	
+186802	Eubacteriales	order	393070.0	urn:lsid:marinespecies.org:taxname:393070	Clostridiales	accepted	393070.0	Clostridiales	1.0	ncbi_id	
+186801	Clostridia	class	565167.0	urn:lsid:marinespecies.org:taxname:565167	Clostridia	accepted	565167.0	Clostridia	1.0	ncbi_id	
+768507	Cytophagales	order	559876.0	urn:lsid:marinespecies.org:taxname:559876	Cytophagales	accepted	559876.0	Cytophagales	1.0	ncbi_id	
+135622	Alteromonadales	order	393019.0	urn:lsid:marinespecies.org:taxname:393019	Alteromonadales	accepted	393019.0	Alteromonadales	1.0	ncbi_id	
+2771471	Sulfurimonadaceae	family								none	no_worms_match
+80840	Burkholderiales	order	393945.0	urn:lsid:marinespecies.org:taxname:393945	Burkholderiales	accepted	393945.0	Burkholderiales	1.0	ncbi_id	
+1471399	Draconibacterium	genus								none	no_worms_match
+907197	Psychrosphaera	genus								none	no_worms_match
+356	Hyphomicrobiales	order	1568381.0	urn:lsid:marinespecies.org:taxname:1568381	Hyphomicrobiales	accepted	1568381.0	Hyphomicrobiales	1.0	ncbi_id	
+1706371	Cellvibrionaceae	family								none	no_worms_match
+187492	Thalassolituus	genus	570592.0	urn:lsid:marinespecies.org:taxname:570592	Oleibacter	accepted	570592.0	Oleibacter	1.0	ncbi_id	
+657	Photobacterium	genus	393998.0	urn:lsid:marinespecies.org:taxname:393998	Photobacterium	accepted	393998.0	Photobacterium	1.0	ncbi_id	
+1129771	Leptotrichiaceae	family								none	no_worms_match
+31989	Paracoccaceae	family	393084.0	urn:lsid:marinespecies.org:taxname:393084	Rhodobacteraceae	accepted	393084.0	Rhodobacteraceae	1.0	ncbi_id	
+296051	Terrimonas	genus	571227.0	urn:lsid:marinespecies.org:taxname:571227	Terrimonas	accepted	571227.0	Terrimonas		ncbi_id	
+497	Psychrobacter	genus	393048.0	urn:lsid:marinespecies.org:taxname:393048	Psychrobacter	accepted	393048.0	Psychrobacter	1.0	ncbi_id	
+429014	Desulfopila	genus	570078.0	urn:lsid:marinespecies.org:taxname:570078	Desulfopila	accepted	570078.0	Desulfopila	1.0	ncbi_id	
+200643	Bacteroidia	class	559844.0	urn:lsid:marinespecies.org:taxname:559844	Bacteroidetes	accepted	559844.0	Bacteroidetes	1.0	ncbi_id	
+239759	Alistipes	genus	559873.0	urn:lsid:marinespecies.org:taxname:559873	Alistipes	accepted	559873.0	Alistipes		ncbi_id	
+1385	Caryophanales	order	393160.0	urn:lsid:marinespecies.org:taxname:393160	Bacillales	accepted	393160.0	Bacillales	1.0	ncbi_id	
+165697	Sphingopyxis	genus	393999.0	urn:lsid:marinespecies.org:taxname:393999	Sphingopyxis	accepted	393999.0	Sphingopyxis	1.0	ncbi_id	
+180162	Cetobacterium	genus	567352.0	urn:lsid:marinespecies.org:taxname:567352	Cetobacterium	accepted	567352.0	Cetobacterium	1.0	ncbi_id	
+28221	Deltaproteobacteria	class	392754.0	urn:lsid:marinespecies.org:taxname:392754	Deltaproteobacteria	accepted	392754.0	Deltaproteobacteria	1.0	ncbi_id	
+69541	Desulfuromonadales	order	570103.0	urn:lsid:marinespecies.org:taxname:570103	Desulfuromonadales	accepted	570103.0	Desulfuromonadales	1.0	ncbi_id	
+53246	Pseudoalteromonas	genus	415881.0	urn:lsid:marinespecies.org:taxname:415881	Pseudoalteromonas	accepted	415881.0	Pseudoalteromonas	1.0	ncbi_id	
+662	Vibrio	genus	889877.0	urn:lsid:marinespecies.org:taxname:889877	Beneckea	accepted	889877.0	Beneckea	1.0	ncbi_id	
+1652133	Halobacteriovorax	genus								none	no_worms_match
+1779162	Suberitida	order	845509.0	urn:lsid:marinespecies.org:taxname:845509	Suberitida	accepted	845509.0	Suberitida	1.0	ncbi_id	
+3118	Ulva	genus	144294.0	urn:lsid:marinespecies.org:taxname:144296	Enteromorpha	unaccepted	144296.0	Ulva	1.0	ncbi_id	status_unaccepted_use_144296
+412158	Chrysochromulina simplex	species	571659.0	urn:lsid:marinespecies.org:taxname:571659	Chrysochromulina simplex	accepted	571659.0	Chrysochromulina simplex	1.0	ncbi_id	

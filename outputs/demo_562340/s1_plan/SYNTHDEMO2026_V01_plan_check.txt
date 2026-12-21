@@ -1,0 +1,8 @@
+Plan check for SYNTHDEMO2026_V01
+assays: WV, RV, CI, HD, BU, UM, GD; planned samples: 1
+RESULT: ready (0 errors, 4 warnings)
+
+WARN   project: 'study_factor' not given (recommended)
+WARN   project: 'sterilise_method' not given (recommended)
+WARN   sample_defaults: 'samp_collect_device' not given (recommended)
+WARN   filters: no wilderlab_uids yet; type each filter's kit/UID barcode into the wilderlab_uid column of the filter map when the filters are loaded

@@ -1,0 +1,7 @@
+Do you want to use a config file from a previous run? [y/N]:  ->  N
+Do you want to use all lib_id (fastq files) or only specific ones? [all/specific]:  ->  all
+Do you want to keep all samples in the BioSample output, or only samp_name values that have blank/NA associatedSequences in the experimentRunMetadata sheet? [all/blank_only]:  ->  all
+Use default value or choose from allowed values for library_strategy? [DEFAULT/Other]:  ->  DEFAULT
+Use default value or choose from allowed values for library_source? [DEFAULT/Other]:  ->  DEFAULT
+Use default value or choose from allowed values for library_selection? [DEFAULT/Other]:  ->  DEFAULT
+Enter instrument_model value (number 1-23, exact value, or press Enter to keep 'Illumina NextSeq 1000 [OBI_0003606]'):  ->  NextSeq 1000

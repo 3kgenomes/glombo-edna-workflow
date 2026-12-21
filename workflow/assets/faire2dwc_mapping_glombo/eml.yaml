@@ -1,0 +1,97 @@
+# FAIRe -> EML crosswalk and settings used by the faire2dwc-eml command.
+
+# EML element -> FAIRe projectMetadata term(s). Leave a value empty to skip that element.
+elements:
+  title: project_name                 # also project/title
+  alternateIdentifier: project_id     # also packageId and project id
+  creator_name: recordedBy            # '|' separated; also project/personnel
+  creator_orcid: recordedByID         # '|' separated, same order as creator_name -> userId
+  contact: project_contact            # "Name (email)" or "Name <email>", '|' separated; also metadataProvider
+  organizationName: institution
+  pubDate: mod_date
+  intellectualRights: license
+  rightsHolder: rightsHolder
+  distribution_url: associated_resource
+  citation: bibliographicCitation     # additionalMetadata/gbif/citation
+  parent_project: parent_project_id   # project/funding
+  taxonomic_target: targetTaxonomicAssay   # per assay -> generalTaxonomicCoverage
+  checklist_version: checkls_ver      # mentioned in the generated abstract
+  keywords:                           # project-level terms added as keywords
+  - assay_type
+  - study_factor
+  keywords_per_assay:                 # assay-level terms added as keywords
+  - target_gene
+  additionalInfo:                     # written as "term: value" paragraphs
+  - dataGeneralizations
+  - informationWithheld
+  - accessRights
+  - code_repo
+
+# Coverage: EML element -> sampleMetadata column / taxa table columns
+coverage:
+  latitude: decimalLatitude           # boundingCoordinates north/south
+  longitude: decimalLongitude         # boundingCoordinates west/east
+  geographicDescription: geo_loc_name
+  date: eventDate                     # temporalCoverage begin/end
+  taxon_ranks:                        # taxa-table columns listed as taxonomicClassification
+  - kingdom
+  - phylum
+  - class
+
+# Licence URL fragment -> title shown in intellectualRights
+licenses:
+  publicdomain/zero/1.0: Creative Commons CCZero (CC0) 1.0 License
+  licenses/by/4.0: Creative Commons Attribution (CC-BY) 4.0 License
+  licenses/by-nc/4.0: Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License
+
+# FAIRe sections turned into EML method steps, in this order
+method_sections:
+- Sample collection
+- Sample storage
+- Sample preparation
+- Nucleic acid extraction
+- PCR
+- Targeted assay detection
+- Library preparation sequencing
+- Bioinformatics
+
+# Terms in those sections that are data, not method description
+not_method_terms:
+- assay_name
+- biological_rep
+- concentration
+- date_ext
+- decimalLatitude
+- decimalLongitude
+- detected_notDetected
+- dna_store_loc
+- eventDate
+- eventDurationValue
+- geo_loc_name
+- pcr2_plate_id
+- pcr_0_1
+- ratioOfAbsorbance260_280
+- samp_store_loc
+- verbatimCoordinateSystem
+- verbatimEventDate
+- verbatimEventTime
+- verbatimLatitude
+- verbatimLongitude
+- verbatimSRS
+
+# A sample-level term with more distinct values than this is treated as data and left out of the methods
+max_distinct_values: 3
+
+# Keywords always added
+base_keywords:
+- environmental DNA
+- eDNA
+- Samplingevent
+
+# projectMetadata terms listed under methods/qualityControl
+quality_control_terms:
+- sterilise_method
+- neg_cont_0_1
+- pos_cont_0_1
+- screen_contam_method
+- screen_other

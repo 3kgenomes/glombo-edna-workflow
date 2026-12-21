@@ -1,0 +1,209 @@
+
+Running BioSample mode...
+
+============================================================
+FAIRE2NCBI - BIOSAMPLE MODE
+============================================================
+Using bundled BioSample template: /datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/docs/NCBI_BioSample_Metadata_Template.tsv
+Do you want to use a config file from a previous run? [y/N]: N
+Loaded template configuration from: /datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/docs/BioSample_config_file_template.yaml
+Using template as base. Interactive prompts will update: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_biosample_config.yaml
+Template file remains unchanged: /datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/docs/BioSample_config_file_template.yaml
+Reading sampleMetadata from: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHDEMO2026_V01_FAIRe.input_for_faire2ncbi.xlsx
+Reading BioSample template from: /datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/docs/NCBI_BioSample_Metadata_Template.tsv
+
+==================================================
+PAIRING BioSampleMetadata and FAIReMetadata
+==================================================
+Final column mapping:
+*sample_name                   --> samp_name
+sample_title                   --> None
+bioproject_accession           --> bioproject_accession
+*organism                      --> None
+*collection_date               --> eventDate
+*depth                         --> maximumDepthInMeters
+*env_broad_scale               --> env_broad_scale
+*env_local_scale               --> env_local_scale
+*env_medium                    --> env_medium
+*geo_loc_name                  --> geo_loc_name
+*lat_lon                       --> ('decimalLatitude', 'decimalLongitude')
+alkalinity                     --> None
+alkalinity_method              --> None
+alkyl_diethers                 --> None
+altitude                       --> None
+aminopept_act                  --> None
+ammonium                       --> None
+atmospheric_data               --> None
+bac_prod                       --> None
+bac_resp                       --> None
+bacteria_carb_prod             --> None
+biomass                        --> None
+bishomohopanol                 --> None
+bromide                        --> None
+calcium                        --> None
+carb_nitro_ratio               --> None
+chem_administration            --> None
+chloride                       --> None
+chlorophyll                    --> chlorophyll
+collection_method              --> samp_collect_method
+conduc                         --> None
+density                        --> None
+diether_lipids                 --> None
+diss_carb_dioxide              --> None
+diss_hydrogen                  --> None
+diss_inorg_carb                --> diss_inorg_carb
+diss_inorg_nitro               --> diss_inorg_nitro
+diss_inorg_phosp               --> None
+diss_org_carb                  --> diss_org_carb
+diss_org_nitro                 --> diss_org_nitro
+diss_oxygen                    --> diss_oxygen
+down_par                       --> None
+elev                           --> elev
+fluor                          --> None
+glucosidase_act                --> None
+isolation_source               --> None
+light_intensity                --> light_intensity
+magnesium                      --> None
+mean_frict_vel                 --> None
+mean_peak_frict_vel            --> None
+misc_param                     --> None
+n_alkanes                      --> None
+neg_cont_type                  --> neg_cont_type
+nitrate                        --> nitrate
+nitrite                        --> nitrite
+nitro                          --> nitro
+omics_observ_id                --> None
+org_carb                       --> org_carb
+org_matter                     --> org_matter
+org_nitro                      --> org_nitro
+organism_count                 --> None
+oxy_stat_samp                  --> None
+part_org_carb                  --> part_org_carb
+part_org_nitro                 --> part_org_nitro
+perturbation                   --> None
+petroleum_hydrocarb            --> None
+ph                             --> ph
+phaeopigments                  --> None
+phosphate                      --> None
+phosplipid_fatt_acid           --> None
+photon_flux                    --> None
+pos_cont_type                  --> pos_cont_type
+potassium                      --> None
+pressure                       --> None
+primary_prod                   --> None
+redox_potential                --> None
+rel_to_oxygen                  --> None
+salinity                       --> salinity
+samp_collect_device            --> samp_collect_device
+samp_mat_process               --> samp_mat_process
+samp_size                      --> samp_size
+samp_store_dur                 --> samp_store_dur
+samp_store_loc                 --> samp_store_loc
+samp_store_temp                --> samp_store_temp
+samp_vol_we_dna_ext            --> samp_vol_we_dna_ext
+silicate                       --> None
+size_frac                      --> size_frac
+size_frac_low                  --> size_frac_low
+size_frac_up                   --> None
+sodium                         --> None
+soluble_react_phosp            --> None
+source_material_id             --> None
+sulfate                        --> None
+sulfide                        --> None
+suspend_part_matter            --> suspend_part_matter
+temp                           --> temp
+tidal_stage                    --> tidal_stage
+tot_depth_water_col            --> tot_depth_water_col
+tot_diss_nitro                 --> tot_diss_nitro
+tot_inorg_nitro                --> tot_inorg_nitro
+tot_nitro                      --> tot_nitro
+tot_part_carb                  --> tot_part_carb
+tot_phosp                      --> None
+turbidity                      --> turbidity
+water_current                  --> water_current
+description                    --> None
+
+# Fields with an asterisk (*) are mandatory. Your submission will fail if any mandatory fields are not completed. If information is unavailable for any mandatory field, please enter 'not collected', 'not applicable' or 'missing' as appropriate.
+The following mandatory columns are empty in your output:
+  *organism
+
+Column '*organism' is empty. Do you want to fill it with 'not collected', 'not applicable', or 'missing'? (Or enter any other value, or leave blank to skip): marine metagenome
+
+==================================================
+HANDLING NUMERICAL COLUMNS WITH UNITS
+==================================================
+
+=== Processing numerical columns and their units ===
+Found 4 numerical columns to process:
+  *depth <- maximumDepthInMeters
+  samp_size <- samp_size
+  samp_store_temp <- samp_store_temp
+  size_frac <- size_frac
+
+Processing: *depth (from maximumDepthInMeters)
+  No unit column found for maximumDepthInMeters
+  MIxS Preferred_unit for 'maximumDepthInMeters': meter
+  Use preferred unit 'meter' for maximumDepthInMeters? [Y/n]: Y
+  Adding unit 'meter' to maximumDepthInMeters
+/datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/scripts/FAIRe2BioSample.py:1339: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '5 meter' has dtype incompatible with int64, please explicitly cast to a compatible dtype first.
+  output_df.at[i, mimarks_col] = f"{value} {chosen_unit}"
+
+Processing: samp_size (from samp_size)
+  Found unit column: samp_size_unit = mL
+/datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/scripts/FAIRe2BioSample.py:1275: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '4200 mL' has dtype incompatible with int64, please explicitly cast to a compatible dtype first.
+  output_df.at[i, mimarks_col] = f"{value} {unit_value}"
+
+Processing: samp_store_temp (from samp_store_temp)
+  No unit column found for samp_store_temp
+  MIxS Preferred_unit for 'samp_store_temp': degree Celsius
+  Use preferred unit 'degree Celsius' for samp_store_temp? [Y/n]: Y
+  Adding unit 'degree Celsius' to samp_store_temp
+/datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/scripts/FAIRe2BioSample.py:1339: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '-80 degree Celsius' has dtype incompatible with int64, please explicitly cast to a compatible dtype first.
+  output_df.at[i, mimarks_col] = f"{value} {chosen_unit}"
+
+Processing: size_frac (from size_frac)
+  No unit column found for size_frac
+  MIxS Preferred_unit for 'size_frac': micrometer
+  Use preferred unit 'micrometer' for size_frac? [Y/n]: Y
+  Adding unit 'micrometer' to size_frac
+/datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow/edna-workflow-v0.3/upstream/FAIRe2NCBI/scripts/FAIRe2BioSample.py:1339: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '0.45 micrometer' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  output_df.at[i, mimarks_col] = f"{value} {chosen_unit}"
+=== Finished processing numerical columns and units ===
+
+
+==================================================
+DUPLICATE ROW CHECKING
+==================================================
+
+==================================================
+SAMPLE TITLE GENERATION
+==================================================
+Using sample_title column: sample_title
+
+Do you want to add values in the sample_title column? [y/N]: n
+Sample title column left blank.
+
+==================================================
+ADDITIONAL COLUMNS FROM SAMPLE METADATA
+==================================================
+Found 9 additional columns from FAIReMetadata:
+   1. samp_category (e.g., sample)
+   2. samp_size_unit (e.g., mL)
+   3. samp_store_sol (e.g., other: CTAB buffer)
+   4. filter_material (e.g., polyethersulfone)
+   5. assay_name (e.g., WV | RV | CI | HD | BU | UM | GD)
+   6. minimumDepthInMeters (e.g., 5)
+   7. coordinateUncertaintyInMeters (e.g., 4233)
+   8. footprintWKT (e.g., LINESTRING (148.89400 -38.46250, 148.89460 -38.46625, 148.89520 -38.47000, 148.89580 -38.47375, 148.89640 -38.47750, 148.89700 -38.48125, 148.89760 -38.48500, 148.89820 -38.48875, 148.89880 -38.49250, 148.89940 -38.49625, 148.90000 -38.50000, 148.90060 -38.50375, 148.90120 -38.50750, 148.90180 -38.51125, 148.90240 -38.51500, 148.90300 -38.51875, 148.90360 -38.52250, 148.90420 -38.52625, 148.90480 -38.53000, 148.90540 -38.53375, 148.90600 -38.53750))
+   9. georeferenceRemarks (e.g., Midpoint of sampling interval, interpolated in time along track.gpx; uncertainty = greatest distance from midpoint to the track during sampling + 30 m)
+
+Do you want to add ALL of these columns to BioSampleMetadata? [Y/n]: Y
+
+==================================================
+WRITING OUTPUT FILE
+==================================================
+Output file path: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_biosample.tsv
+Successfully wrote BioSample metadata to: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_biosample.tsv
+Configuration saved to: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_biosample_config.yaml
+Created new configuration file: /datasets/work/hb-bacterial-genomes/work/eDNA/demo/frontend_demo_562340/demo_out/s5_ncbi/SYNTHETIC_biosample_config.yaml
+Final timestamp: 2026-12-09T17:20:51.892415

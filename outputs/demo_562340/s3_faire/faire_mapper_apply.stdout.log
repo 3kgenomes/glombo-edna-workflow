@@ -1,0 +1,3 @@
+INFO: wrote 1 samples and 41 FAIRe terms, plus 3 user-defined fields; see the log for conversions and the mandatory terms still empty. Check the workbook before you submit it anywhere
+WARNING: several assays: values from the table and the methods are in project_level; give any that differ between assays an assay column in the project values file, or move them to the assay columns
+WARNING: mandatory term with no value: experimentRunMetadata has no rows: no column of the table is a library or run term (lib_id, seq_run_id, filename ...)

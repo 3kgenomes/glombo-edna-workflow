@@ -1,0 +1,12 @@
+# Written by front_end_to_inputs.py from SYNTHDEMO2026_V01_plan.yaml. SYNTHETIC demo: never submit its outputs.
+voyage_id: SYNTHDEMO2026_V01
+project: {project_name: SYNTHETIC, recordedBy: Bere, project_contact: newton684@hotmail.com, institution: CSIRO, license: CC BY 4.0, checksum_method: MD5, platform: ILLUMINA, instrument: 'Illumina NextSeq
+    1000 [OBI_0003606]', neg_cont_0_1: 0, pos_cont_0_1: 0}
+assays: [WV, RV, CI, HD, BU, UM, GD]
+filters:
+  sample_names: [SAMPLE0001001]
+  first_filter_no: 1
+sample_defaults: {geo_loc_name: 'Australia: Tasman Sea', minimumDepthInMeters: 5, maximumDepthInMeters: 5, samp_category: sample, env_broad_scale: 'marine biome [ENVO:00000447]', env_local_scale: 'sea surface
+    layer [ENVO:01001581]', env_medium: 'sea water [ENVO:00002149]', samp_store_temp: -80, samp_store_sol: 'other: CTAB buffer', size_frac: 0.45, filter_material: polyethersulfone}
+wilderlab: {ContactName: Bere, ContactEmail: newton684@hotmail.com, Country: Australia, AssayPanel: Comprehensive marine panel, DataOwner: CSIRO, DataAvailability: Private, EnvironmentType: Marine, BillingName: Bere,
+  BillingEmail: newton684@hotmail.com, BillingAddress: 1 Synthetic Street, ContactPhone: 0000 000 000}

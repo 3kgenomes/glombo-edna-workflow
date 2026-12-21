@@ -1,0 +1,2 @@
+INFO: wrote 1 samples and 42 FAIRe terms, plus 3 user-defined fields; see the log for conversions and the mandatory terms still empty. Check the workbook before you submit it anywhere
+WARNING: several assays: values from the table and the methods are in project_level; give any that differ between assays an assay column in the project values file, or move them to the assay columns

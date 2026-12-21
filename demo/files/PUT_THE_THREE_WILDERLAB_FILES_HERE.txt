@@ -1,0 +1,4 @@
+Copy these three files into this folder (names must match, or edit demo_settings.sh):
+  WLM615159_260913.zip
+  Wilder_lab_Example_Aquatic_Results.xlsx
+  Wilderlab_SampleSubmissionTemplate.xlsx

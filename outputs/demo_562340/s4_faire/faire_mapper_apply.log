@@ -1,0 +1,221 @@
+FAIRe mapper: apply mapping 0.13.4
+
+Check the workbook before you submit it anywhere. FAIRe mapper matched and converted these values, and some may need correcting: this log lists every change, the values left out and the mandatory terms still empty. Run FAIRe-fier on the workbook too: it checks the format and the required fields, not whether the values are right.
+
+## Inputs
+
+- table: SYNTHDEMO2026_V01_sample_table_for_faire.csv, 1 rows and 22 columns
+- crosswalk: SYNTHDEMO2026_V01_crosswalk.sssom.tsv, 22 rows; applied: skos:exactMatch
+- assay type metabarcoding; sample types Water; project ID SYNTHDEMO2026_V01; assays WV,RV,CI,HD,BU,UM,GD
+- comments with each term's definition added to 442 term names, as FAIRe-ator adds them
+- drop-down lists added to 52 columns and rows, from the Drop-down values sheet, as FAIRe-ator adds them
+
+## Review
+
+- none
+
+## Columns written
+
+- 'samp_name' to samp_name (sampleMetadata)
+- 'eventDate' to eventDate (sampleMetadata)
+- 'decimalLatitude' to decimalLatitude (sampleMetadata): trailing zeros (-38.500000) are shown by the cell format but dropped from the stored number, so FAIRe-fier may count fewer decimal places
+- 'decimalLongitude' to decimalLongitude (sampleMetadata): trailing zeros (148.900000) are shown by the cell format but dropped from the stored number, so FAIRe-fier may count fewer decimal places
+- 'samp_size' to samp_size (sampleMetadata): trailing zeros (4200.0) are shown by the cell format but dropped from the stored number, so FAIRe-fier may count fewer decimal places
+- 'samp_size_unit' to samp_size_unit (sampleMetadata)
+- 'samp_collect_device' to samp_collect_device (sampleMetadata)
+- 'env_broad_scale' to env_broad_scale (sampleMetadata)
+- 'env_local_scale' to env_local_scale (sampleMetadata)
+- 'env_medium' to env_medium (sampleMetadata)
+- 'filter_material' to filter_material (sampleMetadata)
+- 'geo_loc_name' to geo_loc_name (sampleMetadata)
+- 'maximumDepthInMeters' to maximumDepthInMeters (sampleMetadata)
+- 'minimumDepthInMeters' to minimumDepthInMeters (sampleMetadata)
+- 'samp_category' to samp_category (sampleMetadata)
+- 'samp_store_sol' to samp_store_sol (sampleMetadata)
+- 'samp_store_temp' to samp_store_temp (sampleMetadata)
+- 'size_frac' to size_frac (sampleMetadata)
+- 'assay_name' to assay_name (sampleMetadata)
+- named after the MIxS or Darwin Core term confirmed in the crosswalk, as user-defined fields in sampleMetadata: 'coordinateUncertaintyInMeters' as coordinateUncertaintyInMeters (Darwin Core); 'footprintWKT' as footprintWKT (Darwin Core); 'georeferenceRemarks' as georeferenceRemarks (Darwin Core)
+
+## Project values
+
+- project_name = SYNTHETIC (projectMetadata)
+- recordedBy = Bere (projectMetadata)
+- project_contact = newton684@hotmail.com (projectMetadata)
+- institution = CSIRO (projectMetadata)
+- license = CC BY 4.0 (projectMetadata)
+- checksum_method = MD5 (projectMetadata)
+- platform = ILLUMINA (projectMetadata)
+- instrument = Illumina NextSeq 1000 [OBI_0003606] (projectMetadata)
+- neg_cont_0_1 = 0 (projectMetadata)
+- pos_cont_0_1 = 0 (projectMetadata)
+- targetTaxonomicAssay = Vertebrates (projectMetadata, assay WV)
+- pcr_cond = initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72 (projectMetadata, assay WV)
+- annealingTemp = 58 (projectMetadata, assay WV)
+- target_gene = 16S rRNA (LSU mitochondria) (projectMetadata, assay WV)
+- pcr_primer_forward = GACGAGAAGACCCTWTGGAGC (projectMetadata, assay WV)
+- pcr_primer_reverse = CCRYGGTCGCCCCAAC (projectMetadata, assay WV)
+- pcr_primer_name_forward = 16S_FishSyn_Short forward (projectMetadata, assay WV)
+- pcr_primer_name_reverse = 16S_FishSyn_Short reverse (projectMetadata, assay WV)
+- pcr_primer_reference_forward = https://doi.org/10.1002/edn3.93 (projectMetadata, assay WV)
+- pcr_primer_reference_reverse = https://doi.org/10.1002/edn3.93 (projectMetadata, assay WV)
+- targetTaxonomicAssay = Vertebrates (projectMetadata, assay RV)
+- pcr_cond = initial denaturation:95_3;denaturation:95_0.083;annealing:58_0.167;elongation:72 (projectMetadata, assay RV)
+- annealingTemp = 58 (projectMetadata, assay RV)
+- target_gene = 12S rRNA (SSU mitochondria) (projectMetadata, assay RV)
+- pcr_primer_forward = TTAGATACCCCACTATGC (projectMetadata, assay RV)
+- pcr_primer_reverse = TAGAACAGGCTCCTCTAG (projectMetadata, assay RV)
+- pcr_primer_name_forward = 12S-V5-F (projectMetadata, assay RV)
+- pcr_primer_name_reverse = 12S-V5-R (projectMetadata, assay RV)
+- pcr_primer_reference_forward = https://doi.org/10.1093/nar/gkr732 (projectMetadata, assay RV)
+- pcr_primer_reference_reverse = https://doi.org/10.1093/nar/gkr732 (projectMetadata, assay RV)
+- targetTaxonomicAssay = Invertebrates (projectMetadata, assay CI)
+- pcr_cond = initial denaturation:95_3;denaturation:95_0.083;annealing:45_0.167;elongation:72 (projectMetadata, assay CI)
+- annealingTemp = 45 (projectMetadata, assay CI)
+- target_gene = COI (projectMetadata, assay CI)
+- pcr_primer_forward = DACWGGWTGAACWGTWTAYCCHCC (projectMetadata, assay CI)
+- pcr_primer_reverse = GTTGTAATAAAATTAAYDGCYCCTARAATDGA (projectMetadata, assay CI)
+- pcr_primer_name_forward = mlCOIintF (modified) (projectMetadata, assay CI)
+- pcr_primer_name_reverse = CIR (projectMetadata, assay CI)
+- pcr_primer_reference_forward = https://frontiersinzoology.biomedcentral.com/articles/10.1186/1742-9994-10-34 (projectMetadata, assay CI)
+- pcr_primer_reference_reverse = https://peerj.com/articles/16963/ (projectMetadata, assay CI)
+- targetTaxonomicAssay = Crustaceans (projectMetadata, assay HD)
+- pcr_cond = initial denaturation:95_3;denaturation:95_0.083;annealing:55_0.167;elongation:72 (projectMetadata, assay HD)
+- annealingTemp = 55 (projectMetadata, assay HD)
+- target_gene = 16S rRNA (LSU mitochondria) (projectMetadata, assay HD)
+- pcr_primer_forward = GGACGATAAGACCCTATAAA (projectMetadata, assay HD)
+- pcr_primer_reverse = ACGCTGTTATCCCTAAAGT (projectMetadata, assay HD)
+- pcr_primer_name_forward = MiDeca-F (projectMetadata, assay HD)
+- pcr_primer_name_reverse = MiDeca-R (projectMetadata, assay HD)
+- pcr_primer_reference_forward = https://mbmg.pensoft.net/article/33835/ (projectMetadata, assay HD)
+- pcr_primer_reference_reverse = https://mbmg.pensoft.net/article/33835/ (projectMetadata, assay HD)
+- targetTaxonomicAssay = Eukaryotes and bacteria (projectMetadata, assay BU)
+- pcr_cond = initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72 (projectMetadata, assay BU)
+- annealingTemp = 52 (projectMetadata, assay BU)
+- target_gene = 18S rRNA (SSU eukaryote) (projectMetadata, assay BU)
+- target_subfragment = V9 (projectMetadata, assay BU)
+- pcr_primer_forward = TTGTACACACCGCCC (projectMetadata, assay BU)
+- pcr_primer_reverse = CCTTCYGCAGGTTCACCTAC (projectMetadata, assay BU)
+- pcr_primer_name_forward = 1389F (projectMetadata, assay BU)
+- pcr_primer_name_reverse = 1510R (projectMetadata, assay BU)
+- pcr_primer_reference_forward = 10.1371/journal.pone.0006372 (projectMetadata, assay BU)
+- pcr_primer_reference_reverse = 10.1371/journal.pone.0006372 (projectMetadata, assay BU)
+- targetTaxonomicAssay = Bacteria (projectMetadata, assay UM)
+- pcr_cond = initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72 (projectMetadata, assay UM)
+- annealingTemp = 52 (projectMetadata, assay UM)
+- target_gene = 16S rRNA (SSU prokaryote) (projectMetadata, assay UM)
+- target_subfragment = V5 (projectMetadata, assay UM)
+- pcr_primer_forward = GGATTAGATACCCTGGTA (projectMetadata, assay UM)
+- pcr_primer_reverse = CCGTCAATTCMTTTRAGTTT (projectMetadata, assay UM)
+- pcr_primer_name_forward = U785F (projectMetadata, assay UM)
+- pcr_primer_name_reverse = U907R (projectMetadata, assay UM)
+- pcr_primer_reference_forward = doi:10.1128/JCM.00670-06 (projectMetadata, assay UM)
+- pcr_primer_reference_reverse = doi: 10.1073/pnas.82.20.6955 (projectMetadata, assay UM)
+- targetTaxonomicAssay = Coral (projectMetadata, assay GD)
+- pcr_cond = initial denaturation:95_3;denaturation:95_0.083;annealing:52_0.167;elongation:72 (projectMetadata, assay GD)
+- annealingTemp = 52 (projectMetadata, assay GD)
+- target_gene = ITS (projectMetadata, assay GD)
+- target_subfragment = ITS2 (projectMetadata, assay GD)
+- pcr_primer_forward = GARTCTTTGAACGCAAATGGC (projectMetadata, assay GD)
+- pcr_primer_reverse = TCGCCGTTACTGAGGGAATC (projectMetadata, assay GD)
+- pcr_primer_name_forward = SCLER5.8SForw (projectMetadata, assay GD)
+- pcr_primer_name_reverse = Acro874_Rev (projectMetadata, assay GD)
+- pcr_primer_reference_forward = https://link.springer.com/article/10.1007/s00338-018-01762-9 (projectMetadata, assay GD)
+- pcr_primer_reference_reverse = https://link.springer.com/article/10.1007/s00338-019-01875-9 (projectMetadata, assay GD)
+- nucl_acid_amp = https://doi.org/10.5281/zenodo.21288920 (projectMetadata, assay WV)
+- nucl_acid_amp = https://doi.org/10.5281/zenodo.21288920 (projectMetadata, assay RV)
+- nucl_acid_amp = https://doi.org/10.5281/zenodo.21288920 (projectMetadata, assay CI)
+- nucl_acid_amp = https://doi.org/10.5281/zenodo.21288920 (projectMetadata, assay HD)
+- nucl_acid_amp = https://doi.org/10.5281/zenodo.21288920 (projectMetadata, assay BU)
+- nucl_acid_amp = https://doi.org/10.5281/zenodo.21288920 (projectMetadata, assay UM)
+- nucl_acid_amp = https://doi.org/10.5281/zenodo.21288920 (projectMetadata, assay GD)
+- pcr_0_1 = 1, as metabarcoding amplifies DNA by PCR
+- checkls_ver is written as the number 1, as the checklist defines it; the README sheet names the exact checklist (FAIRe_checklist_v1.0.2.xlsx)
+
+## Values from find method details
+
+- none
+
+## Commonly confused terms
+
+- targetTaxonomicAssay = Vertebrates (from the values for the whole project): Often confused with targetTaxonomicScope (the taxa the study set out to detect, which can be narrower than what the primers amplify; teleost fish for a fish survey that uses vertebrate primers). Does this describe what the primers amplify, or the taxa the study set out to detect? A fish survey with vertebrate primers has vertebrates as targetTaxonomicAssay and teleost fish as targetTaxonomicScope
+
+## Library tables
+
+- library_BU.csv: 1 rows; columns used: lib_id as lib_id, samp_name as samp_name, filename as filename, checksum_filename as checksum_filename, seq_run_id as seq_run_id, input_read_count as input_read_count
+- library_BU.csv: 1 rows for 1 samples, matched by sample name (1)
+- library_CI.csv: 2 rows; columns used: lib_id as lib_id, samp_name as samp_name, filename as filename, checksum_filename as checksum_filename, seq_run_id as seq_run_id, input_read_count as input_read_count
+- library_CI.csv: 2 rows for 1 samples, matched by sample name (2)
+- library_GD.csv: 1 rows; columns used: lib_id as lib_id, samp_name as samp_name, filename as filename, checksum_filename as checksum_filename, seq_run_id as seq_run_id, input_read_count as input_read_count
+- library_GD.csv: 1 rows for 1 samples, matched by sample name (1)
+- library_HD.csv: 1 rows; columns used: lib_id as lib_id, samp_name as samp_name, filename as filename, checksum_filename as checksum_filename, seq_run_id as seq_run_id, input_read_count as input_read_count
+- library_HD.csv: 1 rows for 1 samples, matched by sample name (1)
+- library_RV.csv: 2 rows; columns used: lib_id as lib_id, samp_name as samp_name, filename as filename, checksum_filename as checksum_filename, seq_run_id as seq_run_id, input_read_count as input_read_count
+- library_RV.csv: 2 rows for 1 samples, matched by sample name (2)
+- library_UM.csv: 1 rows; columns used: lib_id as lib_id, samp_name as samp_name, filename as filename, checksum_filename as checksum_filename, seq_run_id as seq_run_id, input_read_count as input_read_count
+- library_UM.csv: 1 rows for 1 samples, matched by sample name (1)
+- library_WV.csv: 2 rows; columns used: lib_id as lib_id, samp_name as samp_name, filename as filename, checksum_filename as checksum_filename, seq_run_id as seq_run_id, input_read_count as input_read_count
+- library_WV.csv: 2 rows for 1 samples, matched by sample name (2)
+- lib_id is the library name, assay_name and seq_run_id (e.g. WLSR1361_BU_562340_31191132_BU_1361), as FAIRe takes a library to be one amplicon of a sample
+- input_read_count for 10 libraries, from the library table's read count (ENA's read_count counts read pairs for paired libraries)
+
+## OTU and taxonomy tables
+
+- s4_wilderlab_otu.csv: the column 'Target' gives each row's assay; 7 assays (WV, RV, CI, BU, UM, HD, GD), each written as its own table
+- s4_wilderlab_otu.csv (WV): samples as columns; 279 sequences or taxa, 1 samples
+- s4_wilderlab_otu.csv (WV): the identifiers are DNA sequences; written as dna_sequence, with seq_id ASV1 ... ASV279
+- s4_wilderlab_otu.csv (WV): taxonomy from the OTU table (ScientificName, Rank, TaxID)
+- s4_wilderlab_otu.csv (WV): columns not used (no FAIRe taxonomy term): CommonName, Group
+- s4_wilderlab_otu.csv (WV): 3 names given with their rank, written to their rank term; 1 such as 'unclassified Paracalanus' named for the group, without the placeholder's rank or taxonID
+- s4_wilderlab_otu.csv (WV): taxonRank read from the names given, for 1 rows
+- s4_wilderlab_otu.csv (WV): written as otuFinal_WV and taxaFinal_WV (assay WV)
+- s4_wilderlab_otu.csv (RV): samples as columns; 254 sequences or taxa, 1 samples
+- s4_wilderlab_otu.csv (RV): the identifiers are DNA sequences; written as dna_sequence, with seq_id ASV1 ... ASV254
+- s4_wilderlab_otu.csv (RV): taxonomy from the OTU table (ScientificName, Rank, TaxID)
+- s4_wilderlab_otu.csv (RV): columns not used (no FAIRe taxonomy term): CommonName, Group
+- s4_wilderlab_otu.csv (RV): 4 names given with their rank, written to their rank term
+- s4_wilderlab_otu.csv (RV): written as otuFinal_RV and taxaFinal_RV (assay RV)
+- s4_wilderlab_otu.csv (CI): samples as columns; 1673 sequences or taxa, 1 samples
+- s4_wilderlab_otu.csv (CI): the identifiers are DNA sequences; written as dna_sequence, with seq_id ASV1 ... ASV1673
+- s4_wilderlab_otu.csv (CI): taxonomy from the OTU table (ScientificName, Rank, TaxID)
+- s4_wilderlab_otu.csv (CI): columns not used (no FAIRe taxonomy term): CommonName, Group
+- s4_wilderlab_otu.csv (CI): 7 names given with their rank, written to their rank term; 1 such as 'unclassified Paracalanus' named for the group, without the placeholder's rank or taxonID; ranks not in Darwin Core written as other: clade (1)
+- s4_wilderlab_otu.csv (CI): taxonRank read from the names given, for 1 rows
+- s4_wilderlab_otu.csv (CI): written as otuFinal_CI and taxaFinal_CI (assay CI)
+- s4_wilderlab_otu.csv (BU): samples as columns; 412 sequences or taxa, 1 samples
+- s4_wilderlab_otu.csv (BU): the identifiers are DNA sequences; written as dna_sequence, with seq_id ASV1 ... ASV412
+- s4_wilderlab_otu.csv (BU): taxonomy from the OTU table (ScientificName, Rank, TaxID)
+- s4_wilderlab_otu.csv (BU): columns not used (no FAIRe taxonomy term): CommonName, Group
+- s4_wilderlab_otu.csv (BU): 61 names given with their rank, written to their rank term; 2 such as 'unclassified Paracalanus' named for the group, without the placeholder's rank or taxonID; ranks not in Darwin Core written as other: clade (2)
+- s4_wilderlab_otu.csv (BU): taxonRank read from the names given, for 2 rows
+- s4_wilderlab_otu.csv (BU): written as otuFinal_BU and taxaFinal_BU (assay BU)
+- s4_wilderlab_otu.csv (UM): samples as columns; 310 sequences or taxa, 1 samples
+- s4_wilderlab_otu.csv (UM): the identifiers are DNA sequences; written as dna_sequence, with seq_id ASV1 ... ASV310
+- s4_wilderlab_otu.csv (UM): taxonomy from the OTU table (ScientificName, Rank, TaxID)
+- s4_wilderlab_otu.csv (UM): columns not used (no FAIRe taxonomy term): CommonName, Group
+- s4_wilderlab_otu.csv (UM): 119 names given with their rank, written to their rank term
+- s4_wilderlab_otu.csv (UM): written as otuFinal_UM and taxaFinal_UM (assay UM)
+- s4_wilderlab_otu.csv (HD): samples as columns; 25 sequences or taxa, 1 samples
+- s4_wilderlab_otu.csv (HD): the identifiers are DNA sequences; written as dna_sequence, with seq_id ASV1 ... ASV25
+- s4_wilderlab_otu.csv (HD): taxonomy from the OTU table (ScientificName, Rank, TaxID)
+- s4_wilderlab_otu.csv (HD): columns not used (no FAIRe taxonomy term): CommonName, Group
+- s4_wilderlab_otu.csv (HD): written as otuFinal_HD and taxaFinal_HD (assay HD)
+- s4_wilderlab_otu.csv (GD): samples as columns; 355 sequences or taxa, 1 samples
+- s4_wilderlab_otu.csv (GD): the identifiers are DNA sequences; written as dna_sequence, with seq_id ASV1 ... ASV355
+- s4_wilderlab_otu.csv (GD): taxonomy from the OTU table (ScientificName, Rank, TaxID)
+- s4_wilderlab_otu.csv (GD): columns not used (no FAIRe taxonomy term): CommonName, Group
+- s4_wilderlab_otu.csv (GD): 6 names given with their rank, written to their rank term
+- s4_wilderlab_otu.csv (GD): written as otuFinal_GD and taxaFinal_GD (assay GD)
+- output_read_count, output_otu_num, otu_num_tax_assigned for 10 libraries, from s4_wilderlab_otu.csv (WV) (WV), s4_wilderlab_otu.csv (RV) (RV), s4_wilderlab_otu.csv (CI) (CI), s4_wilderlab_otu.csv (BU) (BU), s4_wilderlab_otu.csv (UM) (UM), s4_wilderlab_otu.csv (HD) (HD), s4_wilderlab_otu.csv (GD) (GD): the reads in each sample's column, the sequences with reads, and those of them named to any rank (scientificName)
+
+## Left out
+
+- none
+
+## Warnings
+
+- several assays: values from the table and the methods are in project_level; give any that differ between assays an assay column in the project values file, or move them to the assay columns
+
+## Mandatory terms with no value
+
+- none

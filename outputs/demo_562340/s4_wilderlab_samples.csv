@@ -1,0 +1,2 @@
+UID,ClientSampleID,CollectedBy,CollectionDate,Latitude,Longitude,VolumeFilteredML,EnvironmentType,ClientNotes,Assays,SampleType,samp_name,role
+562340,SAMPLE0001001,Bere,2026-12-11,-38.5,148.9,4200,Marine,,"WV,RV,CI,HD,BU,UM,GD",,SAMPLE0001001,sample
