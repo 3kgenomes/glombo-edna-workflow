@@ -1,9 +1,9 @@
 # Settings for run_demo.sh. Edit the paths once; lines starting with # are notes.
 W=/datasets/work/hb-bacterial-genomes/work/eDNA/claude_nextflow
 
-WF=/datasets/work/hb-bacterial-genomes/work/eDNA/demo/edna-workflow-v0.10.1/edna-workflow   # the workflow folder (the one holding bin/ and assets/)
-UPSTREAM=$W/edna-workflow-v0.3/upstream            # FAIRe_checklist, FAIRe-Galaxy, FAIRe-fier, FAIRe2NCBI
-FAIRE2DWC=$W/idc-faire2dwc-faire2dwc/idc-faire2dwc-faire2dwc
+WF=$HERE/../workflow
+UPSTREAM=${UPSTREAM:-$HERE/../upstream}
+FAIRE2DWC=${FAIRE2DWC:-$HERE/../upstream/faire2dwc}
 
 FROM_FRONT_END=$HERE/from_front_end                # the three files downloaded from the front end go here
 

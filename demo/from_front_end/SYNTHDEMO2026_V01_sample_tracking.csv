@@ -1,2 +1,0 @@
-voyage_id,samp_name,sample_type,filter_no,wilderlab_uid,eventDate,decimalLatitude,decimalLongitude,samp_size,samp_size_unit,qc_flags,date_sent,wilderlab_job_id
-SYNTHDEMO2026_V01,SAMPLE0001001,sample,1,562340,2026-12-11T01:00:00Z/2026-12-11T01:30:00Z,-38.5,148.9,4200,mL,,,
