@@ -10,3 +10,7 @@ upstream/
 .venv/
 my_mock_run/
 demo/demo_out/
+upstream/
+.venv/
+my_mock_run/
+demo/demo_out/
